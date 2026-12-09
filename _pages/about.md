@@ -1,5 +1,26 @@
 ---
 layout: about
+title: home
+permalink: /
+subtitle: Soft matter physics & statistical physics
+
+profile:
+  align: right
+  image: prof_pic.jpg
+  image_circular: false
+  more_info: >
+    <p>PhD in Soft Matter & Statistical Physics</p>
+
+news: false
+selected_papers: true
+social: true
+---
+
+![PNAS Cover]({{ '/assets/img/cover_pnas.jpg' | relative_url }}){: .img-fluid .rounded .z-depth-1 .mb-4}
+
+Hello, I am **Élodie**, Doctor in soft matter physics and statistical physics. Welcome to my personal website, dedicated to sharing my research, publications, and physics activities, as well as a contact form.
+---
+layout: about
 title: about
 permalink: /
 subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
