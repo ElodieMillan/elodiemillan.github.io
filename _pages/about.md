@@ -24,7 +24,7 @@ This is a space dedicated to sharing my research, publications, and activities r
 
 <h2>Contact me</h2>
 
-<form action="https://formspree.io" method="POST" class="mt-4">
+<form action="https://formspree.io/f/mdezazly" method="POST" class="mt-4">
   <div class="form-row">
     <div class="form-group col-md-6">
       <label for="firstName">First Name</label>
