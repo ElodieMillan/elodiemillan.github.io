@@ -12,7 +12,7 @@ nav_order: 4
   <div class="col-sm-6 mt-3">
     <img src="{{ '/assets/img/art/CoverPNASLagoin.webp' | relative_url }}" class="img-fluid rounded z-depth-1" data-zoomable alt="PNAS Cover">
     <div class="caption">
-      <strong>Titre de l'œuvre 1</strong> — Illustration: dispersion of swimming microalgae under flow conditions a microalgae, CNRS press, January 2026.
+      <strong> Illustration: </strong> — dispersion of swimming microalgae under flow conditions a microalgae, CNRS press, January 2026.
     </div>
   </div>
 
