@@ -102,7 +102,7 @@ nav_order: 4
 
   <!-- Œuvre 2 -->
   <div class="col-sm-6 mt-3 mb-4">
-    <img src="{{ '/assets/img/art/bullesPNAS.png' | relative_url }}" class="img-fluid rounded z-depth-1" data-zoomable alt="Cover Farés">
+    <img src="{{ '/assets/img/art/Nico_PNAS.webp' | relative_url }}" class="img-fluid rounded z-depth-1" data-zoomable alt="Cover Farés">
     <div class="caption mt-2" style="text-align: justify;">
       <strong>Illustration:</strong> "Gouttes, plis et plancton : la matière condensée dans tous ses états", <a href="https://pourlascience.fr" target="_blank">Pour la Science, November 2026</a>.
     </div>
