@@ -6,3 +6,15 @@ html[data-theme="dark"] {
   --global-theme-color: #c8a2ff !important;
   --global-hover-color: #e4ccff !important;
 }
+
+/* Couleur vert clair (#9adbbf) pour "Élodie MILLAN, PhD." dans la barre de navigation et sur l'accueil */
+.navbar-brand,
+.post-title {
+  color: #9adbbf !important;
+}
+
+/* Garde la couleur vert clair au survol de la souris sur le nom en haut */
+.navbar-brand:hover {
+  color: #b8ebd5 !important;
+}
+
