@@ -1,0 +1,44 @@
+<script>
+  // Force le thème sombre au chargement de chaque page
+  document.documentElement.setAttribute("data-theme", "dark");
+  document.documentElement.classList.add("dark");
+  localStorage.setItem("theme", "dark");
+</script>
+
+<style>
+  /* 1. Cache le bouton lune/soleil dans le menu */
+  #light-toggle,
+  [data-theme-toggle],
+  button[aria-label*="theme" i],
+  button[title*="theme" i] {
+    display: none !important;
+  }
+
+  /* 2. Couleur lilas clair (#c8a2ff) pour les liens */
+  html[data-theme="dark"],
+  :root {
+    --global-theme-color: #c8a2ff !important;
+    --global-hover-color: #e4ccff !important;
+    --global-footer-link-color: #c8a2ff !important;
+  }
+
+  a:not(.navbar-brand):not(.nav-link):not(.btn) {
+    color: #c8a2ff;
+  }
+  a:not(.navbar-brand):not(.nav-link):not(.btn):hover {
+    color: #e4ccff;
+  }
+
+  /* 3. Couleur vert clair (#9adbbf) pour "Élodie MILLAN, PhD." */
+  .navbar-brand,
+  header a.font-semibold,
+  .post-title,
+  h1.post-title {
+    color: #9adbbf !important;
+  }
+
+  .navbar-brand:hover,
+  header a.font-semibold:hover {
+    color: #b8ebd5 !important;
+  }
+</style>
