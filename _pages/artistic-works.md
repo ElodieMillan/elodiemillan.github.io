@@ -92,19 +92,49 @@ nav_order: 4
 
 <!-- Galerie des œuvres -->
 <div class="row">
-  <!-- Œuvre 1 -->
+  <!-- Œuvre -->
   <div class="col-sm-6 mt-3 mb-4">
     <img src="{{ '/assets/img/art/CoverPNASLagoin.webp' | relative_url }}" class="img-fluid rounded z-depth-1" data-zoomable alt="Cover Lagoin">
     <div class="caption mt-2" style="text-align: justify;">
-      <strong>Illustration:</strong> Dispersion of swimming microalgae under flow conditions, <a href="https://cnrs.fr" target="_blank">CNRS Physique, January 2026</a>.
+      <strong>Illustration:</strong> Dispersion of swimming microalgae under flow conditions, <a href="https://cnrs.fr" target="_blank">CNRS Physique, January 2026</a>.<br>
+      <a href="https://www.pnas.org/doi/10.1073/pnas.2519691122" target="_blank">M. Lagoin, J. Lacherez, G. de Tournemire, A. Badr, Y. Amarouchene, A. Allard, & T. Salez, Enhanced dispersion of active microswimmers in confined flows, Proc. Natl. Acad. Sci. U.S.A. 122 (50) e2519691122, (2025).</a>
     </div>
   </div>
 
-  <!-- Œuvre 2 -->
+  <!-- Œuvre -->
   <div class="col-sm-6 mt-3 mb-4">
     <img src="{{ '/assets/img/art/Nico_PNAS.webp' | relative_url }}" class="img-fluid rounded z-depth-1" data-zoomable alt="Cover Farés">
     <div class="caption mt-2" style="text-align: justify;">
-      <strong>Illustration:</strong> "Gouttes, plis et plancton : la matière condensée dans tous ses états", <a href="https://pourlascience.fr" target="_blank">Pour la Science, November 2026</a>.
+      <strong>Illustration:</strong> "Gouttes, plis et plancton : la matière condensée dans tous ses états", <a href="https://pourlascience.fr" target="_blank">Pour la Science, November 2026</a>.<br>
+      <a href="https://www.pnas.org/doi/10.1073/pnas.2411956121" target="_blank">N. Fares, M. Lavaud, Z. Zhang, A. Jha, Y. Amarouchene, & T. Salez, Observation of Brownian elastohydrodynamic forces acting on confined soft colloids, Proc. Natl. Acad. Sci. U.S.A. 121 (42).</a>
     </div>
   </div>
+
+  <!-- Œuvre -->
+  <div class="col-sm-6 mt-3 mb-4">
+    <img src="{{ '/assets/img/art/EmetbrownLogo.webp' | relative_url }}" class="img-fluid rounded z-depth-1" data-zoomable alt="Logo EmetBrown">
+    <div class="caption mt-2" style="text-align: justify;">
+      <strong>Logo "EMetBrown"</strong> project: "Brownian Motion near Soft Interfaces", January 2021.<br> 
+      <a href="https://www.inp.cnrs.fr/fr/personne/thomas-salez-0" target="_blank">Thomas Salez, ERC Consolidator, Laboratoire Ondes et Matière d'Aquitaine, Univ. Bordeaux, 2023 - 2027.</a>
+    </div>
+  </div>
+
+  <!-- Œuvre -->
+  <div class="col-sm-6 mt-3 mb-4">
+    <img src="{{ '/assets/img/art/bifftannenLogo.webp' | relative_url }}" class="img-fluid rounded z-depth-1" data-zoomable alt="Logo Bifftannen">
+    <div class="caption mt-2" style="text-align: justify;">
+      <strong>Logo "Bifftannen"</strong> project: "Bio-physico-chemical Insights by Fluorescence-free Flow-induced Taylor Analysis using Neuronal Networks for Ensembles of Nanoparticles", January 2021.<br> 
+      <a href="https://www.inp.cnrs.fr/fr/personne/thomas-salez-0" target="_blank">Thomas Salez, ERC Proof of Concept, Laboratoire Ondes et Matière d'Aquitaine, Univ. Bordeaux, 2026 - 2027.</a>
+    </div>
+  </div>
+
+  <!-- Œuvre -->
+  <div class="col-sm-6 mt-3 mb-4">
+    <img src="{{ '/assets/img/art/Cover_Jha.webp' | relative_url }}" class="img-fluid rounded z-depth-1" data-zoomable alt="Cover Jha">
+    <div class="caption mt-2" style="text-align: justify;">
+      <strong>Illustration"</strong>: Inside front cover for Soft Matter journal, January 2025.<br> 
+      <a href="https://pubs.rsc.org/sm/article/21/5/784/913071/Inside-front-cover" target="_blank">A. Jha, Y. Amarouchene, T. Salez, Taylor's swimming sheet near a soft boundary, Soft Matter, 2025,21, 826-834</a>
+    </div>
+  </div>
+  
 </div>
