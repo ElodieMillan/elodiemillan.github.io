@@ -78,7 +78,7 @@ nav_order: 4
 
 <!-- En-tête avec bannière et encart dégradé violet/vert -->
 <div class="art-hero">
-  <img src="{{ '/assets/img/art/banniere.jpg' | relative_url }}" 
+  <img src="{{ '/assets/img/font_fluide.png' | relative_url }}" 
        alt="Scientific artistic works banner" 
        class="art-hero-banner">
   
