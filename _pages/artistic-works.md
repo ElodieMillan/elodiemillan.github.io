@@ -7,6 +7,20 @@ nav_order: 4
 ---
 
 <style>
+  /* Couleur lilas clair pour les liens des légendes */
+  .caption a {
+    color: #c8a2ff; /* Lilas lumineux très lisible sur fond sombre */
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+  }
+
+  /* Couleur au survol de la souris */
+  .caption a:hover {
+    color: #e4ccff; /* Lilas encore plus clair */
+    text-decoration: underline;
+  }
+  
   /* Masquer l'en-tête standard d'al-folio pour utiliser notre bannière personnalisée */
   .post-header {
     display: none;
