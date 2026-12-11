@@ -35,7 +35,7 @@
       institution: Lycée Michel-Montaigne, Bordeaux
       year: 2018 - 2019
       description:
-        - Observation and teaching in "Classes Préparatoires aux Grandes Écoles".
+        - 'Observation and teaching in "Classes Préparatoires aux Grandes Écoles".'
     - title: Internship Research Lab
       institution: LOMA, University of Bordeaux
       year: 2018
@@ -75,11 +75,11 @@
       year: 2019 - 2020
       description:
         - Numerical simulations, high performance computation and partial differential equations.
-    - title: Master "Agrégation de Physique"
+    - title: 'Master "Agrégation de Physique"'
       institution: University of Bordeaux
       year: 2018 - 2019
       description:
-        - General physics - Preparation to "Agrégation de Physique" French competitive exam.
+        - 'General physics - Preparation to "Agrégation de Physique" French competitive exam.'
     - title: "Master's degree in Physics: Lasers, Matter and Nanosciences"
       institution: University of Bordeaux
       year: 2017 - 2018
@@ -170,4 +170,4 @@
       institution: University of Bordeaux
       year: 2017 - 2022
       description:
-        - "Forum des Masters", Interns conference, Doctoral school day.
+        - '"Forum des Masters", Interns conference, Doctoral school day.'
