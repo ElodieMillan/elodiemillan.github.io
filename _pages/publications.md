@@ -10,11 +10,64 @@ nav_order: 2
 <!-- _pages/publications.md -->
 
 <!-- Bibsearch Feature -->
-
 {% include bib_search.liquid %}
-
 <div class="publications">
-
 {% bibliography %}
-
 </div>
+
+
+
+<style>
+/* Style commun aux 4 étiquettes */
+.publications abbr.badge,
+.publications .abbr abbr,
+.publications .badge {
+  font-weight: 600 !important;
+  border: none !important;
+  padding: 0.3rem 0.65rem !important;
+  border-radius: 5px !important;
+  letter-spacing: 0.02em;
+}
+
+/* 1. Thesis : Violet profond */
+.badge-thesis {
+  background-color: #5b3e82 !important;
+  color: #ffffff !important;
+}
+
+/* 2. Article : Violet moyen (assorti à votre bandeau) */
+.badge-article {
+  background-color: #7c5ba6 !important;
+  color: #ffffff !important;
+}
+
+/* 3. Talk : Violet lavande */
+.badge-talk {
+  background-color: #a382cf !important;
+  color: #16141a !important;
+}
+
+/* 4. Poster : Lilas clair lumineux */
+.badge-poster {
+  background-color: #c8a2ff !important;
+  color: #16141a !important;
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  var badges = document.querySelectorAll(".publications abbr, .publications .badge, .publications .abbr *");
+  badges.forEach(function (el) {
+    var txt = el.textContent.trim().toLowerCase();
+    if (txt.includes("thesis") || txt.includes("thèse")) {
+      el.classList.add("badge-thesis");
+    } else if (txt.includes("article") || txt.includes("paper") || txt.includes("journal")) {
+      el.classList.add("badge-article");
+    } else if (txt.includes("talk") || txt.includes("oral") || txt.includes("conf")) {
+      el.classList.add("badge-talk");
+    } else if (txt.includes("poster")) {
+      el.classList.add("badge-poster");
+    }
+  });
+});
+</script>
