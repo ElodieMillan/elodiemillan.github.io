@@ -32,13 +32,15 @@ social: true
   }
 
   /* Image de fond pleine largeur */
-  .home-hero-bg {
+   .home-hero-bg {
     position: absolute;
     inset: 0;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    filter: brightness(0.75); /* Assombrit légèrement l'image pour que le texte blanc ressorte */
+    /* Ajuste le recadrage : 1ère valeur = gauche/droite, 2ème valeur = haut/bas */
+    object-position: 50% 35%;
+    filter: brightness(0.8);
     z-index: 1;
   }
 
