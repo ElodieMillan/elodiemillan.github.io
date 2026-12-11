@@ -21,9 +21,6 @@
     margin-top: -2.5rem;
     height: 410px;
     overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
   }
 
@@ -35,23 +32,46 @@
     height: 100%;
     object-fit: cover;
     /* Ajuste le recadrage : 1ère valeur = gauche/droite, 2ème valeur = haut/bas */
-    object-position: 50% 10%;
+    object-position: 50% 20%;
     filter: brightness(0.8);
     z-index: 1;
   }
 
-  /* Contenu centré par-dessus l'image */
+  /* Positionné tout à droite et à 1/3 du haut de la bannière */
   .home-hero-content {
-    position: relative;
+    position: absolute;
+    top: 28%; /* Place le bloc au tiers supérieur */
+    right: 3.5rem; /* Colle le bloc à droite (ajustez la marge ici) */
     z-index: 2;
-    width: 100%;
-    max-width: 930px;
-    padding: 0 2rem;
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: 2.2rem;
+    gap: 2rem;
   }
+
+  @media (max-width: 768px) {
+  .home-hero-banner {
+    height: auto;
+    padding: 3rem 1rem;
+    display: flex;
+    justify-content: center;
+  }
+  .home-hero-content {
+    position: static;
+    flex-direction: column-reverse;
+    justify-content: center;
+    text-align: center;
+    gap: 1.2rem;
+  }
+  .home-hero-title {
+    text-align: center;
+    font-size: 2.1rem;
+  }
+  .home-hero-avatar {
+    width: 145px;
+    height: 170px;
+  }
+}
 
   .home-hero-title {
     color: #ffffff !important;
