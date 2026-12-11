@@ -60,6 +60,25 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 </p>
 </div>
 
+
+.cv .card-text li > div:nth-child(2),
+.cv ul.card-text > li {
+  display: flex;
+  flex-direction: column;
+}
+.cv ul.card-text > li ul {
+  order: 2;
+  margin-top: 0.3rem;
+  margin-bottom: 0.3rem;
+}
+.cv ul.card-text > li > div:nth-child(2),
+.cv ul.card-text > li > p:nth-of-type(2) {
+  order: 3;
+  color: #a0a0a0;
+  font-style: italic;
+}
+
+
 <div class="publications mt-5">
   <h3 style="color: #9adbbf; font-size: 1.4rem; margin-bottom: 1rem;">References</h3>
   {% bibliography --cited %}
