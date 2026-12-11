@@ -137,7 +137,7 @@ nav_order: 4
   <div class="col-sm-6 mt-3 mb-4">
     <img src="{{ '/assets/img/art/bifftannenLogo.webp' | relative_url }}" class="img-fluid rounded z-depth-1" data-zoomable alt="Logo Bifftannen">
     <div class="caption mt-2" style="text-align: justify;">
-      <strong>Logo "Bifftannen"</strong> project: "Bio-physico-chemical Insights by Fluorescence-free Flow-induced Taylor Analysis using Neuronal Networks for Ensembles of Nanoparticles", January 2021.<br> 
+      <strong>Logo "Bifftannen"</strong> project: "Bio-physico-chemical Insights by Fluorescence-free Flow-induced Taylor Analysis using Neuronal Networks for Ensembles of Nanoparticles", December 2025.<br> 
       <a href="https://www.inp.cnrs.fr/fr/personne/thomas-salez-0" target="_blank">Thomas Salez, ERC Proof of Concept, Laboratoire Ondes et Matière d'Aquitaine, Univ. Bordeaux, 2026 - 2027.</a>
     </div>
   </div>
