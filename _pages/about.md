@@ -88,7 +88,7 @@ social: true
     font-size: 2.6rem;
     font-weight: 700;
     letter-spacing: -0.02em;
-    color: #9adbbf !important;
+    color: #c8a2ff !important;
     margin-bottom: 1.5rem;
   }
 
