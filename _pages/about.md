@@ -135,8 +135,13 @@ social: true
       font-size: 2.1rem;
     }
     .home-hero-avatar {
-      width: 145px;
-      height: 170px;
+    width: 245px;
+    height: 285px;
+    object-fit: cover;
+    border-radius: 42% 58% 60% 40% / 45% 42% 58% 55%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    flex-shrink: 0;
     }
   }
 </style>
@@ -147,7 +152,6 @@ social: true
   <img src="{{ '/assets/img/Nico_PNAS_horizontale.webp' | relative_url }}" alt="Bannière gouttes" class="home-hero-bg">
   
   <div class="home-hero-content">
-    <h1 class="home-hero-title">Élodie MILLAN,<br>PhD.</h1>
     <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Élodie Millan" class="home-hero-avatar">
   </div>
 </div>
