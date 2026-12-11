@@ -164,7 +164,7 @@ social: true
 </div>
 
 <div class="home-subtitle-section">
-<h2>Soft matter physics</h2>
+<h2 style="background: linear-gradient(90deg, #c8a2ff 0%, #9adbbf 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; display: inline-block;">Soft matter physics</h2>
 <p style="text-align: justify; font-size: 1.18rem; line-height: 1.8; margin-bottom: 1.2rem;">
 Hello, I am <strong>Élodie</strong>, Doctor in soft matter physics and statistical physics. Welcome to my personal website, dedicated to my professional activities.
 </p>
