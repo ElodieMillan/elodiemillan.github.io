@@ -18,7 +18,66 @@ img: /assets/img/12.jpg
     {% include figure.liquid path="assets/img/11.jpg" title="example image" class="img-fluid rounded z-depth-1" %}
   <span class="nt">&lt;/div&gt;</span>
 <span class="nt">&lt;/div&gt;</span>
-</code></pre></div></div> </article> <div id="giscus_thread"> <blockquote class="block-danger"> <h5>giscus comments misconfigured</h5> <p>Please follow instructions at <a href="http://giscus.app" rel="external nofollow noopener" target="_blank">http://giscus.app</a> and update your giscus configuration.</p> <p>Missing required keys: <code>repo_id, category_id</code>.</p> </blockquote> </div> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Élodie Millan. © 2026 Élodie Millan. Powered by Jekyll with al-folio theme. </div> </footer> <script>
+</code></pre></div></div> </article> <div id="giscus_thread"> <blockquote class="block-danger"> <h5>giscus comments misconfigured</h5> <p>Please follow instructions at <a href="http://giscus.app" rel="external nofollow noopener" target="_blank">http://giscus.app</a> and update your giscus configuration.</p> <p>Missing required keys: <code>repo_id, category_id</code>.</p> </blockquote> </div> </div> </div> <footer class="fixed-bottom" role="contentinfo"> <div class="container mt-0"> © Copyright 2026 Élodie Millan. © 2026 Élodie Millan. Powered by Jekyll with al-folio theme. <style>
+  #light-toggle, nav button:last-of-type { display: none !important; }
+  header nav { position: relative !important; }
+  header nav::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 33.333%;
+    height: 100%;
+    background-color: #76609A;
+    z-index: 0;
+  }
+  .custom-violet-brand {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 33.333%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff !important;
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-decoration: none !important;
+    z-index: 10;
+    padding: 0 1rem;
+    white-space: nowrap;
+  }
+  .custom-violet-brand:hover { color: #f0e6ff !important; }
+  header nav > * { position: relative; z-index: 5; }
+  html[data-theme="dark"], :root {
+    --global-theme-color: #c8a2ff !important;
+    --global-hover-color: #e4ccff !important;
+    --global-footer-link-color: #c8a2ff !important;
+  }
+  a:not(.custom-violet-brand):not(.nav-link):not(.btn) { color: #c8a2ff; }
+  a:not(.custom-violet-brand):not(.nav-link):not(.btn):hover { color: #e4ccff; }
+  @media (max-width: 768px) {
+    header nav::before, .custom-violet-brand { width: 65%; font-size: 0.95rem; }
+  }
+</style> <script>
+  (function() {
+    document.documentElement.setAttribute("data-theme", "dark");
+    document.documentElement.classList.add("dark");
+    localStorage.setItem("theme", "dark");
+    var nav = document.querySelector("header nav");
+    if (nav && !document.querySelector(".custom-violet-brand")) {
+      var oldBrand = nav.querySelector(".navbar-brand");
+      if (oldBrand) { oldBrand.style.display = "none"; }
+      var a = document.createElement("a");
+      a.href = "/";
+      a.className = "custom-violet-brand";
+      a.textContent = "Élodie MILLAN, PhD";
+      nav.insertBefore(a, nav.firstChild);
+    }
+  })();
+</script> </div> </footer> <script>
   window.alFolio = {
     compatBootstrap: false
   };
