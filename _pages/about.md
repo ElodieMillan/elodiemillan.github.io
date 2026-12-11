@@ -39,7 +39,7 @@ social: true
     height: 100%;
     object-fit: cover;
     /* Ajuste le recadrage : 1ère valeur = gauche/droite, 2ème valeur = haut/bas */
-    object-position: 50% 80%;
+    object-position: 50% 70%;
     filter: brightness(0.8);
     z-index: 1;
   }
@@ -132,6 +132,18 @@ social: true
   </div>
 </div>
 
+<div class="home-subtitle-section">
+<h2>Soft matter physics</h2>
+<p style="text-align: justify; font-size: 1.18rem; line-height: 1.8; margin-bottom: 1.2rem;">
+Hello, I am <strong>Élodie</strong>, Doctor in soft matter physics and statistical physics. Welcome to my personal website, dedicated to my professional activities.
+</p>
+<p style="text-align: justify; font-size: 1.18rem; line-height: 1.8; margin-bottom: 1.2rem;">
+This is a space dedicated to sharing my research works, publications, and activities related to physics.
+</p>
+<p style="text-align: justify; font-size: 1.18rem; line-height: 1.8; margin-bottom: 0;">
+You can also contact me via the contact form at the bottom of the page.
+</p>
+</div>
 
 
 
