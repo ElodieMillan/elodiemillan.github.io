@@ -1,13 +1,10 @@
 ---
-layout: cv
+layout: page
 permalink: /cv/
 title: CV
 nav: true
 nav_order: 2
-cv_pdf: 
 description: 
-toc:
-  sidebar: left
 ---
 
 <style>
@@ -18,9 +15,9 @@ toc:
   border-left: 4px solid #c8a2ff;
   border-radius: 6px;
 }
-.cv-about-me h2 {
+.cv-about-me h2, .cv-section-title {
   color: #9adbbf !important;
-  font-size: 1.8rem;
+  font-size: 1.75rem;
   margin-bottom: 1.2rem;
 }
 .cv-about-me p {
@@ -32,12 +29,57 @@ toc:
 .cv-about-me p:last-child {
   margin-bottom: 0;
 }
-.cv h3.card-title {
-  color: #9adbbf !important;
+.cv-card {
+  background-color: rgba(255, 255, 255, 0.02);
+  border: 1px solid #424246;
+  border-radius: 8px;
+  padding: 1.6rem 2rem;
+  margin-bottom: 2rem;
 }
-.cv .badge {
-  background-color: #76609A !important;
-  color: #ffffff !important;
+.cv-item {
+  display: flex;
+  gap: 1.5rem;
+  padding-bottom: 1.2rem;
+  margin-bottom: 1.2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+.cv-item:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+.cv-date {
+  min-width: 115px;
+  flex-shrink: 0;
+}
+.cv-date span {
+  display: inline-block;
+  background-color: #76609A;
+  color: #ffffff;
+  font-size: 0.82rem;
+  font-weight: 600;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+}
+.cv-details h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0 0 0.35rem 0;
+}
+.cv-desc {
+  margin: 0 0 0.35rem 0;
+  padding-left: 1.2rem;
+  font-size: 0.98rem;
+}
+.cv-place {
+  font-style: italic;
+  color: #a8a8b3;
+  font-size: 0.92rem;
+  margin: 0;
+}
+@media (max-width: 640px) {
+  .cv-item { flex-direction: column; gap: 0.5rem; }
 }
 </style>
 
@@ -60,26 +102,177 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 </p>
 </div>
 
+<!-- 1. ACADEMIC EXPERIENCES -->
+<div class="cv-card">
+<h3 class="cv-section-title">Academic experiences</h3>
 
-.cv .card-text li > div:nth-child(2),
-.cv ul.card-text > li {
-  display: flex;
-  flex-direction: column;
-}
-.cv ul.card-text > li ul {
-  order: 2;
-  margin-top: 0.3rem;
-  margin-bottom: 0.3rem;
-}
-.cv ul.card-text > li > div:nth-child(2),
-.cv ul.card-text > li > p:nth-of-type(2) {
-  order: 3;
-  color: #a0a0a0;
-  font-style: italic;
-}
-
-
-<div class="publications mt-5">
-  <h3 style="color: #9adbbf; font-size: 1.4rem; margin-bottom: 1rem;">References</h3>
-  {% bibliography --cited %}
+<div class="cv-item">
+<div class="cv-date"><span>2025 - Now</span></div>
+<div class="cv-details">
+<h4>Postdoctoral fellow</h4>
+<ul class="cv-desc"><li>Coupled transport in nanoconfined electrolytes.</li></ul>
+<p class="cv-place">CNRS, Laboratoire Interdisciplinaire de Physique (LIPHY), University of Grenoble-Alpes</p>
 </div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2025</span></div>
+<div class="cv-details">
+<h4>Methodological and disciplinary tutoring</h4>
+<ul class="cv-desc"><li>Support for university students with specific needs and Python code tutoring.</li></ul>
+<p class="cv-place">Cellule Phase, University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2024</span></div>
+<div class="cv-details">
+<h4>Postdoctoral fellow</h4>
+<ul class="cv-desc"><li>Microscopic and rheological study of water droplet inclusions in an elastomer (PDMS).</li></ul>
+<p class="cv-place">CNRS, Laboratoire Ondes et Matière d'Aquitaine (LOMA), University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2020 - 2024</span></div>
+<div class="cv-details">
+<h4>PhD</h4>
+<ul class="cv-desc"><li>Numerical simulations of confined Brownian motion.</li></ul>
+<p class="cv-place">LOMA, University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2020 - 2022</span></div>
+<div class="cv-details">
+<h4>Teaching</h4>
+<ul class="cv-desc"><li>Tutorials and lab classes (see Teaching section).</li></ul>
+<p class="cv-place">UF de Physique et UF de Science de l'Ingénieur, University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2020</span></div>
+<div class="cv-details">
+<h4>Internship Research Lab</h4>
+<ul class="cv-desc"><li>Brownian particle near a wall.</li></ul>
+<p class="cv-place">LOMA, University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2018 - 2019</span></div>
+<div class="cv-details">
+<h4>Internship Teaching</h4>
+<ul class="cv-desc"><li>Observation and teaching in "Classes Préparatoires aux Grandes Écoles".</li></ul>
+<p class="cv-place">Lycée Michel-Montaigne, Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2018</span></div>
+<div class="cv-details">
+<h4>Internship Research Lab</h4>
+<ul class="cv-desc"><li>Cohesion of active particles at interfaces.</li></ul>
+<p class="cv-place">LOMA, University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2017 - 2019</span></div>
+<div class="cv-details">
+<h4>Teaching</h4>
+<ul class="cv-desc"><li>Jury for the orals of Licence 2 of physics.</li></ul>
+<p class="cv-place">UF de Physique, University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2017</span></div>
+<div class="cv-details">
+<h4>Internship Research Lab</h4>
+<ul class="cv-desc"><li>Methanol deutered in a region of Orion Nebula.</li></ul>
+<p class="cv-place">Laboratoire d'Astrophysique de Bordeaux, University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2016</span></div>
+<div class="cv-details">
+<h4>Internship Research Lab</h4>
+<ul class="cv-desc"><li>Laser equation simulations.</li></ul>
+<p class="cv-place">Centre Lasers Intenses et Applications, University of Bordeaux</p>
+</div>
+</div>
+</div>
+
+<!-- 2. EDUCATION -->
+<div class="cv-card">
+<h3 class="cv-section-title">Education</h3>
+
+<div class="cv-item">
+<div class="cv-date"><span>2025</span></div>
+<div class="cv-details">
+<h4>Qualification de droit commun</h4>
+<ul class="cv-desc"><li>Eligible to apply to the bodies of French university professors and lecturers.</li></ul>
+<p class="cv-place">French National Council of Universities (CNU)</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2020 - 2024</span></div>
+<div class="cv-details">
+<h4>PhD in Physics: Lasers, Matter and Nanosciences</h4>
+<ul class="cv-desc"><li>Numerical simulations of confined Brownian motion.</li></ul>
+<p class="cv-place">École Doctorale des Sciences de l'Ingénieur, University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2019 - 2020</span></div>
+<div class="cv-details">
+<h4>1st year of Master in Applied Mathematics</h4>
+<ul class="cv-desc"><li>Numerical simulations, high performance computation and partial differential equations.</li></ul>
+<p class="cv-place">University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2018 - 2019</span></div>
+<div class="cv-details">
+<h4>Master "Agrégation de Physique"</h4>
+<ul class="cv-desc"><li>General physics - Preparation to "Agrégation de Physique" French competitive exam.</li></ul>
+<p class="cv-place">University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2017 - 2018</span></div>
+<div class="cv-details">
+<h4>Master's degree in Physics: Lasers, Matter and Nanosciences</h4>
+<ul class="cv-desc"><li>Soft matter, Condensed Matter, Biophysics, Nanophysics, Optics and Lasers.</li></ul>
+<p class="cv-place">University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2015 - 2016</span></div>
+<div class="cv-details">
+<h4>Bachelor's degree in Physics</h4>
+<ul class="cv-desc"><li>Mechanics, Relativity, Quantum Physics, Mathematics for Physics, Nuclear Physics, Electronics, Electromagnetism, Fluid Physics, Numerical methods, Wave optics and diffraction.</li></ul>
+<p class="cv-place">University of Bordeaux</p>
+</div>
+</div>
+
+<div class="cv-item">
+<div class="cv-date"><span>2013 - 2014</span></div>
+<div class="cv-details">
+<h4>Two years of Bachelor's degree in Physics-Chemistry</h4>
+<ul class="cv-desc"><li>Thermodynamics, Atomic structure, Mechanics, Quantum Physics, Optics, Electronics, Organic Chemistry and Inorganic Chemistry.</li></ul>
+<p class="cv-place">University of Bordeaux</p>
+</div>
+</div>
+</div>
+
+<!-- 3. FORMATIONS & TRAINING -->
+<div class="cv-card">
