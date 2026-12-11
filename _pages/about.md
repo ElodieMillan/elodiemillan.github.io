@@ -74,10 +74,12 @@ social: true
     font-size: 2.1rem;
   }
   .home-hero-avatar {
-    width: 300px;
-    height: 345px;
-    object-fit: cover;
-    border-radius: 42% 58% 60% 40% / 45% 42% 58% 55%;
+    width: 310px !important;
+    height: 360px !important;
+    max-width: none !important;
+    max-height: none !important;
+    object-fit: cover !important;
+    border-radius: 42% 58% 60% 40% / 45% 42% 58% 55% !important;
     box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
     border: 2px solid rgba(255, 255, 255, 0.35);
     flex-shrink: 0;
@@ -159,12 +161,12 @@ social: true
   <img src="{{ '/assets/img/Nico_PNAS_horizontale.webp' | relative_url }}" alt="Bannière gouttes" class="home-hero-bg">
   
   <div class="home-hero-content">
-    <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Élodie Millan" class="home-hero-avatar">
+    <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Élodie Millan" class="home-hero-avatar" style="width: 310px !important; height: 360px !important; max-width: none !important;">
   </div>
 </div>
 
 <div class="home-subtitle-section">
-<h2 style="background: linear-gradient(90deg, #c8a2ff 0%, #9adbbf 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; display: inline-block;">Soft matter physics</h2>
+<h2 style="background: linear-gradient(90deg, #c8a2ff 0%, #9adbbf 100%); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; display: inline-block;">Soft matter physics & Nanofluidics</h2>
 <p style="text-align: justify; font-size: 1.18rem; line-height: 1.8; margin-bottom: 1.2rem;">
 Hello, I am <strong>Élodie</strong>, Doctor in soft matter physics and statistical physics. Welcome to my personal website, dedicated to my professional activities.
 </p>
