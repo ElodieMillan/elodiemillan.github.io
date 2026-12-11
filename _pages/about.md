@@ -2,12 +2,6 @@
 layout: about
 title: home
 permalink: /
-subtitle: 
-
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false
 
 news: false
 selected_papers: false
@@ -15,13 +9,12 @@ social: true
 ---
 
 <style>
-  /* Masque l'en-tête et la photo par défaut d'al-folio sur la page d'accueil */
-  .about .post-header,
-  .about .profile {
+  /* Masque l'en-tête par défaut d'al-folio */
+  .post-header {
     display: none !important;
   }
 
-  /* 1. Bannière pleine largeur (sort du conteneur central de 930px) */
+  /* 1. Bannière pleine largeur */
   .home-hero-banner {
     position: relative;
     width: 100vw;
@@ -31,18 +24,28 @@ social: true
     margin-right: -50vw;
     margin-top: -2.5rem;
     height: 410px;
-    background-image: linear-gradient(rgba(15, 23, 35, 0.25), rgba(15, 23, 35, 0.35)),
-                      url('{{ "/assets/img/Nico_PNAS_horizontale.png" | relative_url }}');
-    background-size: cover;
-    background-position: center;
+    overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
     box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
   }
 
-  /* Contenu centré à l'intérieur de la bannière */
+  /* Image de fond pleine largeur */
+  .home-hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.75); /* Assombrit légèrement l'image pour que le texte blanc ressorte */
+    z-index: 1;
+  }
+
+  /* Contenu centré par-dessus l'image */
   .home-hero-content {
+    position: relative;
+    z-index: 2;
     width: 100%;
     max-width: 930px;
     padding: 0 2rem;
@@ -52,18 +55,16 @@ social: true
     gap: 2.2rem;
   }
 
-  /* Votre nom en blanc aligné à droite face à la photo */
   .home-hero-title {
     color: #ffffff !important;
     font-size: 2.8rem;
     font-weight: 300;
     line-height: 1.2;
     text-align: right;
-    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
     margin: 0;
   }
 
-  /* Photo de profil avec forme organique (galet) comme sur votre capture */
   .home-hero-avatar {
     width: 175px;
     height: 205px;
@@ -74,7 +75,7 @@ social: true
     flex-shrink: 0;
   }
 
-  /* 2. Grand titre centré sous la bannière */
+  /* Grand titre centré sous la bannière */
   .home-subtitle-section {
     text-align: center;
     margin: 3rem auto 2.5rem auto;
@@ -85,7 +86,7 @@ social: true
     font-size: 2.6rem;
     font-weight: 700;
     letter-spacing: -0.02em;
-    color: #9adbbf !important; /* Votre vert clair */
+    color: #9adbbf !important;
     margin-bottom: 1.5rem;
   }
 
@@ -96,7 +97,6 @@ social: true
     margin-bottom: 1.2rem;
   }
 
-  /* Adaptation mobile */
   @media (max-width: 768px) {
     .home-hero-banner {
       height: auto;
@@ -116,32 +116,20 @@ social: true
       width: 145px;
       height: 170px;
     }
-    .home-subtitle-section h2 {
-      font-size: 2rem;
-    }
   }
 </style>
 
-<!-- Bannière pleine largeur avec gouttes, titre et photo -->
+<!-- Bannière pleine largeur -->
 <div class="home-hero-banner">
+  <!-- Vérifiez bien si le dossier est /assets/img/ ou /assets/img/art/ -->
+  <img src="{{ '/assets/img/Nico_PNAS_horizontale.webp' | relative_url }}" alt="Bannière gouttes" class="home-hero-bg">
+  
   <div class="home-hero-content">
     <h1 class="home-hero-title">Élodie MILLAN,<br>PhD.</h1>
     <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="Élodie Millan" class="home-hero-avatar">
   </div>
 </div>
 
-<!-- Section de présentation centrée -->
-<div class="home-subtitle-section">
-  <h2>Soft matter physics</h2>
-
-  <p>
-    Hello, I am <strong>Élodie</strong>, Doctor in soft matter physics and statistical physics. Welcome to my personal website, dedicated to my professional activities.
-  </p>
-
-  <p>
-    This is a space dedicated to sharing my research, publications, and activities related to physics. You can also contact me via the form below.
-  </p>
-</div>
 
 
 
