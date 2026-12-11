@@ -32,7 +32,7 @@ social: true
     margin-top: -2.5rem;
     height: 410px;
     background-image: linear-gradient(rgba(15, 23, 35, 0.25), rgba(15, 23, 35, 0.35)),
-                      url('{{ "/assets/img/banniere_gouttes.jpg" | relative_url }}');
+                      url('{{ "/assets/img/Nico_PNAS_horizontale.png" | relative_url }}');
     background-size: cover;
     background-position: center;
     display: flex;
