@@ -47,7 +47,7 @@ toc:
 I hold a PhD in soft matter physics and statistical physics. I am interested in the field of soft matter physics and statistical physics, from microscopic to macroscopic scales. I combine experimental physics with numerical modeling to maintain a versatile approach to the fundamental questions in my research in physics.
 </p>
 <p>
-Between 2020 and 2024, I carried out a doctoral thesis on the numerical simulation of confined Brownian motion {% cite CLÉ_3 %}, a phenomenon describing the random motion of microparticles in a fluid, driven by thermal agitation. This study quantified the non-Gaussian nature of the displacement of such a particle when confined between two rigid walls, complementing an experimental study {% cite CLÉ_2 %}. It also contributed to validating theoretical predictions through a substantial set of numerical simulations {% cite CLÉ_1 %}. You can find the corresponding code on my GitHub page: <a href="https://github.com" target="_blank">Numerical_simulations_of_confined_brownian_motion</a>.
+Between 2020 and 2024, I carried out a doctoral thesis on the numerical simulation of confined Brownian motion {% cite millan2024thesis %}, a phenomenon describing the random motion of microparticles in a fluid, driven by thermal agitation. This study quantified the non-Gaussian nature of the displacement of such a particle when confined between two rigid walls, complementing an experimental study {% cite alexandre2022 %}. It also contributed to validating theoretical predictions through a substantial set of numerical simulations {% cite millan2023 %}. You can find the corresponding code on my GitHub page: <a href="https://github.com" target="_blank">Numerical_simulations_of_confined_brownian_motion</a>.
 </p>
 <p>
 In 2024, I conducted a six-month experimental postdoctoral project on the formation of water droplets in a hydrophobic polymer, polydimethylsiloxane (PDMS). I quantified and characterized the nucleation sites of microdroplets within the material, whose concentration can be controlled by adding sodium chloride or glycerol to the water [Pingulkar et al., Soft Matter, 2024]. These phenomena are mapped at the microscopic scale by interferometry and physicochemical analyses. At the macroscopic scale, I measured the evaporation of water through PDMS membranes of different thicknesses and studied the mechanical response of the material by rheology.
@@ -58,4 +58,9 @@ Since 2025, I have been in postdoctoral research, where, using a dynamic Surface
 <p>
 I have a strong interest in teaching physics and in scientific outreach. My academic background has allowed me to explore fundamental physics, acquire basic knowledge in chemistry, as well as in applied mathematics, particularly in high-performance computing and numerical simulation.
 </p>
+</div>
+
+<div class="publications mt-5">
+  <h3 style="color: #9adbbf; font-size: 1.4rem; margin-bottom: 1rem;">References</h3>
+  {% bibliography --cited %}
 </div>
