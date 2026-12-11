@@ -1,4 +1,4 @@
-cv:
+
   name: Élodie Millan, PhD
   label: Researcher in Soft Matter & Statistical Physics
   location: Grenoble, France
@@ -70,6 +70,30 @@ cv:
         end_date: 2016
         highlights:
           - Laser equation simulations.
+
+    Other experiences:
+      - institution: Scientific Illustration & Graphic Design
+        area: LOMA, University of Bordeaux
+        start_date: 2021
+        end_date: 2024
+        highlights:
+          - Creation of covers and logo design for scientific articles and projects.
+      - institution: Workshop Organization
+        area: LOMA, University of Bordeaux
+        start_date: 2020
+        end_date: 2024
+        highlights:
+          - Organisation of poster sessions.
+      - institution: Volunteering for the 80th anniversary of the CNRS
+        area: CapSciences, Bordeaux
+        start_date: 2019
+        end_date: 2019
+      - institution: Volunteering to promote the physics sector
+        area: University of Bordeaux
+        start_date: 2017
+        end_date: 2022
+        highlights:
+          - Forum des Masters, Interns conference, Doctoral school day.
 
     Education:
       - institution: Qualification de droit commun
@@ -173,26 +197,3 @@ cv:
           - "General Physics: Lab class in optics basics (12 hours), 1st year of Bachelor's Life and Earth Sciences."
           - "Thermodynamics and Relativity: Lab class of thermodynamics (8 hours), 2nd year of Bachelor's Physics."
 
-    Other experiences:
-      - institution: Scientific Illustration & Graphic Design
-        area: LOMA, University of Bordeaux
-        start_date: 2021
-        end_date: 2024
-        highlights:
-          - Creation of covers and logo design for scientific articles and projects.
-      - institution: Workshop Organization
-        area: LOMA, University of Bordeaux
-        start_date: 2020
-        end_date: 2024
-        highlights:
-          - Organisation of poster sessions.
-      - institution: Volunteering for the 80th anniversary of the CNRS
-        area: CapSciences, Bordeaux
-        start_date: 2019
-        end_date: 2019
-      - institution: Volunteering to promote the physics sector
-        area: University of Bordeaux
-        start_date: 2017
-        end_date: 2022
-        highlights:
-          - Forum des Masters, Interns conference, Doctoral school day.
