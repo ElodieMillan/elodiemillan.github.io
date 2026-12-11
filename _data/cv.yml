@@ -4,165 +4,158 @@ cv:
   location: Grenoble, France
   sections:
     Academic experiences:
-      - company: CNRS, Laboratoire Interdisciplinaire de Physique (LIPHY), University of Grenoble-Alpes
-        position: Postdoctoral fellow
+      - institution: Postdoctoral fellow
+        area: CNRS, Laboratoire Interdisciplinaire de Physique (LIPHY), University of Grenoble-Alpes
         start_date: 2025
-        end_date: present
+        end_date: Now
         highlights:
           - Coupled transport in nanoconfined electrolytes.
-      - company: Cellule Phase, University of Bordeaux
-        position: Methodological and disciplinary tutoring
+      - institution: Methodological and disciplinary tutoring
+        area: Cellule Phase, University of Bordeaux
         start_date: 2025
         end_date: 2025
         highlights:
           - Support for university students with specific needs and Python code tutoring.
-      - company: CNRS, Laboratoire Ondes et Matière d'Aquitaine (LOMA), University of Bordeaux
-        position: Postdoctoral fellow
+      - institution: Postdoctoral fellow
+        area: CNRS, Laboratoire Ondes et Matière d'Aquitaine (LOMA), University of Bordeaux
         start_date: 2024
         end_date: 2024
         highlights:
           - Microscopic and rheological study of water droplet inclusions in an elastomer (PDMS).
-      - company: LOMA, University of Bordeaux
-        position: PhD
+      - institution: PhD
+        area: LOMA, University of Bordeaux
         start_date: 2020
         end_date: 2024
         highlights:
           - Numerical simulations of confined Brownian motion.
-      - company: UF de Physique et UF de Science de l'Ingénieur, University of Bordeaux
-        position: Teaching
+      - institution: Teaching
+        area: UF de Physique et UF de Science de l'Ingénieur, University of Bordeaux
         start_date: 2020
         end_date: 2022
         highlights:
           - Tutorials and lab classes (see Teaching section).
-      - company: LOMA, University of Bordeaux
-        position: Internship Research Lab
+      - institution: Internship Research Lab
+        area: LOMA, University of Bordeaux
         start_date: 2020
         end_date: 2020
         highlights:
           - Brownian particle near a wall.
-      - company: Lycée Michel-Montaigne, Bordeaux
-        position: Internship Teaching
+      - institution: Internship Teaching
+        area: Lycée Michel-Montaigne, Bordeaux
         start_date: 2018
         end_date: 2019
         highlights:
           - Observation and teaching in Classes Préparatoires aux Grandes Écoles.
-      - company: LOMA, University of Bordeaux
-        position: Internship Research Lab
+      - institution: Internship Research Lab
+        area: LOMA, University of Bordeaux
         start_date: 2018
         end_date: 2018
         highlights:
           - Cohesion of active particles at interfaces.
-      - company: UF de Physique, University of Bordeaux
-        position: Teaching
+      - institution: Teaching
+        area: UF de Physique, University of Bordeaux
         start_date: 2017
         end_date: 2019
         highlights:
           - Jury for the orals of Licence 2 of physics.
-      - company: Laboratoire d'Astrophysique de Bordeaux, University of Bordeaux
-        position: Internship Research Lab
+      - institution: Internship Research Lab
+        area: Laboratoire d'Astrophysique de Bordeaux, University of Bordeaux
         start_date: 2017
         end_date: 2017
         highlights:
           - Methanol deutered in a region of Orion Nebula.
-      - company: Centre Lasers Intenses et Applications, University of Bordeaux
-        position: Internship Research Lab
+      - institution: Internship Research Lab
+        area: Centre Lasers Intenses et Applications, University of Bordeaux
         start_date: 2016
         end_date: 2016
         highlights:
           - Laser equation simulations.
 
     Education:
-      - institution: French National Council of Universities (CNU)
-        area: Qualification de droit commun
-        study_type: Qualification
+      - institution: Qualification de droit commun
+        area: French National Council of Universities (CNU)
         start_date: 2025
         end_date: 2025
         highlights:
           - Eligible to apply to the bodies of French university professors and lecturers.
-      - institution: École Doctorale des Sciences de l'Ingénieur, University of Bordeaux
-        area: "Physics: Lasers, Matter and Nanosciences"
-        study_type: PhD
+      - institution: "PhD in Physics: Lasers, Matter and Nanosciences"
+        area: École Doctorale des Sciences de l'Ingénieur, University of Bordeaux
         start_date: 2020
         end_date: 2024
         highlights:
           - Numerical simulations of confined Brownian motion.
-      - institution: University of Bordeaux
-        area: Applied Mathematics (1st year of Master)
-        study_type: Master
+      - institution: 1st year of Master in Applied Mathematics
+        area: University of Bordeaux
         start_date: 2019
         end_date: 2020
         highlights:
           - Numerical simulations, high performance computation and partial differential equations.
-      - institution: University of Bordeaux
-        area: Agrégation de Physique
-        study_type: Master
+      - institution: Master "Agrégation de Physique"
+        area: University of Bordeaux
         start_date: 2018
         end_date: 2019
         highlights:
           - General physics - Preparation to Agrégation de Physique French competitive exam.
-      - institution: University of Bordeaux
-        area: "Physics: Lasers, Matter and Nanosciences"
-        study_type: Master's degree
+      - institution: "Master's degree in Physics: Lasers, Matter and Nanosciences"
+        area: University of Bordeaux
         start_date: 2017
         end_date: 2018
         highlights:
           - Soft matter, Condensed Matter, Biophysics, Nanophysics, Optics and Lasers.
-      - institution: University of Bordeaux
-        area: Physics
-        study_type: Bachelor's degree
+      - institution: Bachelor's degree in Physics
+        area: University of Bordeaux
         start_date: 2015
         end_date: 2016
         highlights:
           - Mechanics, Relativity, Quantum Physics, Mathematics for Physics, Nuclear Physics, Electronics, Electromagnetism, Fluid Physics, Numerical methods, Wave optics and diffraction.
-      - institution: University of Bordeaux
-        area: Physics-Chemistry
-        study_type: Two years of Bachelor's degree
+      - institution: Two years of Bachelor's degree in Physics-Chemistry
+        area: University of Bordeaux
         start_date: 2013
         end_date: 2014
         highlights:
           - Thermodynamics, Atomic structure, Mechanics, Quantum Physics, Optics, Electronics, Organic Chemistry and Inorganic Chemistry.
 
     Formations & Training:
-      - company: Les Houches
-        position: WE Heraeus School
+      - institution: WE Heraeus School
+        area: Les Houches
         start_date: 2026
         end_date: 2026
         highlights:
           - Nonequilibrium physics in nanoconfinement.
-      - company: University of Lyon
-        position: Research ethics
+      - institution: Research ethics
+        area: University of Lyon
         start_date: 2023
         end_date: 2023
         highlights:
           - Training in research ethics and scientific integrity.
-      - company: University of Bordeaux
-        position: Group dynamics in teaching situations
+      - institution: Group dynamics in teaching situations
+        area: University of Bordeaux
         start_date: 2023
         end_date: 2023
         highlights:
           - Prepare the professional future of doctoral students in both the public and private sectors.
-      - company: University of Bordeaux
-        position: University pedagogy Course B
+      - institution: University pedagogy Course B
+        area: University of Bordeaux
         start_date: 2023
         end_date: 2023
         highlights:
           - Training through teaching.
-      - company: University of Bordeaux
-        position: Scientific integrity in research professions
+      - institution: Scientific integrity in research professions
+        area: University of Bordeaux
         start_date: 2021
         end_date: 2021
         highlights:
           - Training in research ethics and scientific integrity.
-      - company: University of Bordeaux
-        position: History and epistemology of science seminar
+      - institution: History and epistemology of science seminar
+        area: University of Bordeaux
         start_date: 2021
         end_date: 2021
         highlights:
           - Strengthen the scientific culture of doctoral students in their disciplinary or interdisciplinary field.
 
     Teaching:
-      - company: University of Bordeaux
-        position: Teaching Assistant (65 hours)
+      - institution: Teaching Assistant (65 hours)
+        area: University of Bordeaux
         start_date: 2021
         end_date: 2022
         highlights:
@@ -170,8 +163,8 @@ cv:
           - "Structures and vibrations: Tutorials and lab classes of vibrating mechanics (32 hours), 3rd year of Bachelor's IMSAT Engineering."
           - "Electromagnetism: Tutorials and lab classes of electrostatics and magnetostatics (16 hours), 3rd year of Bachelor's Physics."
           - "Mechanical system at equilibrium: Tutorials of calorimetry (16 hours), 1st year of Bachelor's IMSAT Engineering."
-      - company: University of Bordeaux
-        position: Teaching Assistant (65 hours)
+      - institution: Teaching Assistant (65 hours)
+        area: University of Bordeaux
         start_date: 2020
         end_date: 2021
         highlights:
@@ -181,24 +174,24 @@ cv:
           - "Thermodynamics and Relativity: Lab class of thermodynamics (8 hours), 2nd year of Bachelor's Physics."
 
     Other experiences:
-      - company: LOMA, University of Bordeaux
-        position: Scientific Illustration & Graphic Design
+      - institution: Scientific Illustration & Graphic Design
+        area: LOMA, University of Bordeaux
         start_date: 2021
         end_date: 2024
         highlights:
           - Creation of covers and logo design for scientific articles and projects.
-      - company: LOMA, University of Bordeaux
-        position: Workshop Organization
+      - institution: Workshop Organization
+        area: LOMA, University of Bordeaux
         start_date: 2020
         end_date: 2024
         highlights:
           - Organisation of poster sessions.
-      - company: CapSciences, Bordeaux
-        position: Volunteering for the 80th anniversary of the CNRS
+      - institution: Volunteering for the 80th anniversary of the CNRS
+        area: CapSciences, Bordeaux
         start_date: 2019
         end_date: 2019
-      - company: University of Bordeaux
-        position: Volunteering to promote the physics sector
+      - institution: Volunteering to promote the physics sector
+        area: University of Bordeaux
         start_date: 2017
         end_date: 2022
         highlights:
