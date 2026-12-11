@@ -198,7 +198,7 @@ You can also contact me via the contact form at the bottom of the page.
 <textarea id="message" name="message" rows="5" required style="width: 100%; padding: 0.6rem 0.85rem; border-radius: 6px; border: 1px solid #424246; background-color: rgba(255,255,255,0.05); color: inherit;"></textarea>
 </div>
 <div style="text-align: center; margin-top: 0.5rem;">
-<button type="submit" style="background-color: #c8a2ff; color: #1c1c1d; font-weight: 600; padding: 0.65rem 2.2rem; border: none; border-radius: 6px; cursor: pointer;">Submit</button>
+<button type="submit" style="background-color: #9adbbf; color: #1c1c1d; font-weight: 600; padding: 0.65rem 2.2rem; border: none; border-radius: 6px; cursor: pointer;">Submit</button>
 </div>
 </form>
 </div>
