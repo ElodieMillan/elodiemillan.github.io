@@ -1,95 +1,221 @@
 ---
 layout: page
 permalink: /cv/
-title: CV
+title: CV & Background
 nav: true
 nav_order: 2
 description: 
 ---
 
 <style>
-.cv-about-me {
-  margin-bottom: 2.8rem;
-  padding: 1.8rem 2rem;
-  background-color: rgba(255, 255, 255, 0.03);
-  border-left: 4px solid #c8a2ff;
+.post-header { display: none !important; }
+
+/* Structure globale avec sommaire latéral fixe */
+.portfolio-layout {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 2.5rem;
+  align-items: start;
+  margin-top: 1rem;
+}
+
+/* Sommaire latéral cliquable */
+.portfolio-sidebar {
+  position: sticky;
+  top: 5.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid #424246;
+  border-radius: 10px;
+  padding: 1.4rem;
+}
+.portfolio-sidebar-title {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #9adbbf;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.portfolio-nav {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+.portfolio-nav a {
+  display: block;
+  padding: 0.4rem 0.7rem;
   border-radius: 6px;
+  color: #d0d0d8 !important;
+  text-decoration: none !important;
+  font-size: 0.92rem;
+  transition: all 0.2s ease;
+  border-left: 2px solid transparent;
 }
-.cv-about-me h2, .cv-section-title {
-  color: #9adbbf !important;
-  font-size: 1.75rem;
-  margin-bottom: 1.2rem;
+.portfolio-nav a:hover {
+  background: rgba(200, 162, 255, 0.1);
+  color: #c8a2ff !important;
+  border-left-color: #c8a2ff;
 }
-.cv-about-me p {
+
+/* Titres de sections */
+.sec-heading {
+  font-size: 1.85rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #c8a2ff 0%, #9adbbf 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+  margin: 0 0 1.4rem 0;
+  scroll-margin-top: 5.5rem;
+}
+
+/* Bloc About Me avec illustration à droite */
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 0.85fr;
+  gap: 2rem;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid #424246;
+  border-radius: 12px;
+  padding: 2rem;
+  margin-bottom: 3rem;
+  align-items: center;
+}
+.about-hero-grid p {
   text-align: justify !important;
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   line-height: 1.75;
   margin-bottom: 1rem;
 }
-.cv-about-me p:last-child {
-  margin-bottom: 0;
-}
-.cv-card {
-  background-color: rgba(255, 255, 255, 0.02);
-  border: 1px solid #424246;
-  border-radius: 8px;
-  padding: 1.6rem 2rem;
-  margin-bottom: 2rem;
-}
-.cv-item {
+.about-hero-grid p:last-child { margin-bottom: 0; }
+.about-visual-box {
   display: flex;
-  gap: 1.5rem;
-  padding-bottom: 1.2rem;
-  margin-bottom: 1.2rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  flex-direction: column;
+  gap: 1rem;
 }
-.cv-item:last-child {
-  border-bottom: none;
-  margin-bottom: 0;
-  padding-bottom: 0;
+.about-visual-box img {
+  width: 100%;
+  border-radius: 8px;
+  border: 1px solid rgba(200, 162, 255, 0.25);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
 }
-.cv-date {
-  min-width: 115px;
+.about-visual-caption {
+  font-size: 0.82rem;
+  color: #a8a8b3;
+  text-align: center;
+  font-style: italic;
+}
+
+/* Grille 2 colonnes pour les cartes d'expérience et formation */
+.cards-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.3rem;
+  margin-bottom: 3rem;
+}
+.info-card {
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid #424246;
+  border-radius: 10px;
+  padding: 1.4rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.info-card:hover {
+  border-color: rgba(200, 162, 255, 0.5);
+  transform: translateY(-2px);
+}
+.info-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 0.8rem;
+  margin-bottom: 0.7rem;
+}
+.info-card h4 {
+  font-size: 1.08rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin: 0;
+  line-height: 1.35;
+}
+.pill-date {
+  background: #76609A;
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.22rem 0.6rem;
+  border-radius: 20px;
+  white-space: nowrap;
   flex-shrink: 0;
 }
-.cv-date span {
-  display: inline-block;
-  background-color: #76609A;
-  color: #ffffff;
-  font-size: 0.82rem;
-  font-weight: 600;
-  padding: 0.25rem 0.6rem;
-  border-radius: 4px;
+.info-card-desc {
+  font-size: 0.95rem;
+  color: #dcdce2;
+  line-height: 1.55;
+  margin: 0 0 0.8rem 0;
 }
-.cv-details h4 {
-  font-size: 1.1rem;
-  font-weight: 600;
-  color: #ffffff;
-  margin: 0 0 0.35rem 0;
-}
-.cv-desc {
-  margin: 0 0 0.35rem 0;
-  padding-left: 1.2rem;
-  font-size: 0.98rem;
-}
-.cv-place {
+.info-card-place {
+  font-size: 0.85rem;
+  color: #9adbbf;
   font-style: italic;
-  color: #a8a8b3;
-  font-size: 0.92rem;
   margin: 0;
+  padding-top: 0.6rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
 }
-@media (max-width: 640px) {
-  .cv-item { flex-direction: column; gap: 0.5rem; }
+
+/* Liste compacte à puces pour Teaching */
+.teaching-list {
+  margin: 0.5rem 0 0.8rem 0;
+  padding-left: 1.1rem;
+  font-size: 0.92rem;
+  color: #dcdce2;
+  line-height: 1.5;
+}
+.teaching-list li { margin-bottom: 0.35rem; }
+
+@media (max-width: 900px) {
+  .portfolio-layout { grid-template-columns: 1fr; }
+  .portfolio-sidebar { position: static; }
+  .portfolio-nav { flex-direction: row; flex-wrap: wrap; }
+  .about-hero-grid, .cards-grid-2 { grid-template-columns: 1fr; }
 }
 </style>
 
-<div class="cv-about-me">
-<h2>About Me</h2>
+<div class="portfolio-layout">
+
+<!-- SOMMAIRE CLIQUABLE À GAUCHE -->
+<aside class="portfolio-sidebar">
+<div class="portfolio-sidebar-title">Contents</div>
+<ul class="portfolio-nav">
+<li><a href="#about-me">About Me</a></li>
+<li><a href="#academic-experiences">Academic Experiences</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#training">Formations &amp; Training</a></li>
+<li><a href="#teaching">Teaching</a></li>
+<li><a href="#other-experiences">Other Experiences</a></li>
+<li><a href="#references">References</a></li>
+</ul>
+</aside>
+
+<!-- CONTENU PRINCIPAL EN COLONNES -->
+<div>
+
+<!-- 1. ABOUT ME + ILLUSTRATION -->
+<h2 id="about-me" class="sec-heading">About Me</h2>
+<div class="about-hero-grid">
+<div>
 <p>
 I hold a PhD in soft matter physics and statistical physics. I am interested in the field of soft matter physics and statistical physics, from microscopic to macroscopic scales. I combine experimental physics with numerical modeling to maintain a versatile approach to the fundamental questions in my research in physics.
 </p>
 <p>
-Between 2020 and 2024, I carried out a doctoral thesis on the numerical simulation of confined Brownian motion {% cite millan2024thesis %}, a phenomenon describing the random motion of microparticles in a fluid, driven by thermal agitation. This study quantified the non-Gaussian nature of the displacement of such a particle when confined between two rigid walls, complementing an experimental study {% cite alexandre2022 %}. It also contributed to validating theoretical predictions through a substantial set of numerical simulations {% cite millan2023 %}. You can find the corresponding code on my GitHub page: <a href="https://github.com" target="_blank">Numerical_simulations_of_confined_brownian_motion</a>.
+Between 2020 and 2024, I carried out a doctoral thesis on the numerical simulation of confined Brownian motion {% cite millan2024thesis %}, a phenomenon describing the random motion of microparticles in a fluid, driven by thermal agitation. This study quantified the non-Gaussian nature of the displacement of such a particle when confined between two rigid walls, complementing an experimental study {% cite alexandre2022 %}. It also contributed to validating theoretical predictions through a substantial set of numerical simulations {% cite millan2023 %}. Code available on GitHub: <a href="https://github.com" target="_blank">Numerical_simulations_of_confined_brownian_motion</a>.
 </p>
 <p>
 In 2024, I conducted a six-month experimental postdoctoral project on the formation of water droplets in a hydrophobic polymer, polydimethylsiloxane (PDMS). I quantified and characterized the nucleation sites of microdroplets within the material, whose concentration can be controlled by adding sodium chloride or glycerol to the water [Pingulkar et al., Soft Matter, 2024]. These phenomena are mapped at the microscopic scale by interferometry and physicochemical analyses. At the macroscopic scale, I measured the evaporation of water through PDMS membranes of different thicknesses and studied the mechanical response of the material by rheology.
@@ -102,178 +228,67 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 </p>
 </div>
 
-<div class="cv-card">
-<h3 class="cv-section-title">Academic experiences</h3>
-
-<div class="cv-item">
-<div class="cv-date"><span>2025 - Now</span></div>
-<div class="cv-details">
-<h4>Postdoctoral fellow</h4>
-<ul class="cv-desc"><li>Coupled transport in nanoconfined electrolytes.</li></ul>
-<p class="cv-place">CNRS, Laboratoire Interdisciplinaire de Physique (LIPHY), University of Grenoble-Alpes</p>
+<!-- Colonne illustration : remplacez par vos schémas scientifiques -->
+<div class="about-visual-box">
+<img src="{{ '/assets/img/art/bullesPNAS.png' | relative_url }}" alt="Soft matter illustration" data-zoomable>
+<div class="about-visual-caption">Microdroplets &amp; soft matter interfaces (Scientific illustration)</div>
+<img src="{{ '/assets/img/art/CoverPNASLagoin.webp' | relative_url }}" alt="Confined transport illustration" data-zoomable>
+<div class="about-visual-caption">Confined transport &amp; hydrodynamics</div>
 </div>
 </div>
 
-<div class="cv-item">
-<div class="cv-date"><span>2025</span></div>
-<div class="cv-details">
-<h4>Methodological and disciplinary tutoring</h4>
-<ul class="cv-desc"><li>Support for university students with specific needs and Python code tutoring.</li></ul>
-<p class="cv-place">Cellule Phase, University of Bordeaux</p>
+<!-- 2. ACADEMIC EXPERIENCES (2 COLONNES) -->
+<h2 id="academic-experiences" class="sec-heading">Academic Experiences</h2>
+<div class="cards-grid-2">
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Postdoctoral fellow</h4><span class="pill-date">2025 – Now</span></div>
+<p class="info-card-desc">Coupled transport in nanoconfined electrolytes using a dynamic Surface Force Apparatus (dSFA).</p>
 </div>
+<p class="info-card-place">CNRS, Laboratoire Interdisciplinaire de Physique (LIPHY), Univ. Grenoble-Alpes</p>
 </div>
 
-<div class="cv-item">
-<div class="cv-date"><span>2024</span></div>
-<div class="cv-details">
-<h4>Postdoctoral fellow</h4>
-<ul class="cv-desc"><li>Microscopic and rheological study of water droplet inclusions in an elastomer (PDMS).</li></ul>
-<p class="cv-place">CNRS, Laboratoire Ondes et Matière d'Aquitaine (LOMA), University of Bordeaux</p>
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Methodological &amp; disciplinary tutoring</h4><span class="pill-date">2025</span></div>
+<p class="info-card-desc">Support for university students with specific needs and Python code tutoring.</p>
 </div>
-</div>
-
-<div class="cv-item">
-<div class="cv-date"><span>2020 - 2024</span></div>
-<div class="cv-details">
-<h4>PhD</h4>
-<ul class="cv-desc"><li>Numerical simulations of confined Brownian motion.</li></ul>
-<p class="cv-place">LOMA, University of Bordeaux</p>
-</div>
+<p class="info-card-place">Cellule Phase, University of Bordeaux</p>
 </div>
 
-<div class="cv-item">
-<div class="cv-date"><span>2020 - 2022</span></div>
-<div class="cv-details">
-<h4>Teaching</h4>
-<ul class="cv-desc"><li>Tutorials and lab classes (see Teaching section).</li></ul>
-<p class="cv-place">UF de Physique et UF de Science de l'Ingénieur, University of Bordeaux</p>
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Postdoctoral fellow</h4><span class="pill-date">2024</span></div>
+<p class="info-card-desc">Microscopic and rheological study of water droplet inclusions in an elastomer (PDMS).</p>
 </div>
-</div>
-
-<div class="cv-item">
-<div class="cv-date"><span>2020</span></div>
-<div class="cv-details">
-<h4>Internship Research Lab</h4>
-<ul class="cv-desc"><li>Brownian particle near a wall.</li></ul>
-<p class="cv-place">LOMA, University of Bordeaux</p>
-</div>
+<p class="info-card-place">CNRS, Laboratoire Ondes et Matière d'Aquitaine (LOMA), Univ. Bordeaux</p>
 </div>
 
-<div class="cv-item">
-<div class="cv-date"><span>2018 - 2019</span></div>
-<div class="cv-details">
-<h4>Internship Teaching</h4>
-<ul class="cv-desc"><li>Observation and teaching in "Classes Préparatoires aux Grandes Écoles".</li></ul>
-<p class="cv-place">Lycée Michel-Montaigne, Bordeaux</p>
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>PhD Researcher</h4><span class="pill-date">2020 – 2024</span></div>
+<p class="info-card-desc">Numerical simulations of confined Brownian motion between rigid walls.</p>
 </div>
-</div>
-
-<div class="cv-item">
-<div class="cv-date"><span>2018</span></div>
-<div class="cv-details">
-<h4>Internship Research Lab</h4>
-<ul class="cv-desc"><li>Cohesion of active particles at interfaces.</li></ul>
-<p class="cv-place">LOMA, University of Bordeaux</p>
-</div>
+<p class="info-card-place">LOMA, University of Bordeaux</p>
 </div>
 
-<div class="cv-item">
-<div class="cv-date"><span>2017 - 2019</span></div>
-<div class="cv-details">
-<h4>Teaching</h4>
-<ul class="cv-desc"><li>Jury for the orals of Licence 2 of physics.</li></ul>
-<p class="cv-place">UF de Physique, University of Bordeaux</p>
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Teaching Assistant</h4><span class="pill-date">2020 – 2022</span></div>
+<p class="info-card-desc">Tutorials and lab classes in physics and engineering (65h/year).</p>
 </div>
-</div>
-
-<div class="cv-item">
-<div class="cv-date"><span>2017</span></div>
-<div class="cv-details">
-<h4>Internship Research Lab</h4>
-<ul class="cv-desc"><li>Methanol deutered in a region of Orion Nebula.</li></ul>
-<p class="cv-place">Laboratoire d'Astrophysique de Bordeaux, University of Bordeaux</p>
-</div>
+<p class="info-card-place">UF de Physique et UF de Science de l'Ingénieur, Univ. Bordeaux</p>
 </div>
 
-<div class="cv-item">
-<div class="cv-date"><span>2016</span></div>
-<div class="cv-details">
-<h4>Internship Research Lab</h4>
-<ul class="cv-desc"><li>Laser equation simulations.</li></ul>
-<p class="cv-place">Centre Lasers Intenses et Applications, University of Bordeaux</p>
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Research Internships (M2, M1, L3, L2)</h4><span class="pill-date">2016 – 2020</span></div>
+<p class="info-card-desc">Brownian particle near a wall (2020), Active particles at interfaces (2018), Deuterated methanol in Orion Nebula (2017), Laser simulations (2016).</p>
 </div>
-</div>
+<p class="info-card-place">LOMA, LAB &amp; CELIA, University of Bordeaux</p>
 </div>
 
-<div class="cv-card">
-<h3 class="cv-section-title">Education</h3>
-
-<div class="cv-item">
-<div class="cv-date"><span>2025</span></div>
-<div class="cv-details">
-<h4>Qualification de droit commun</h4>
-<ul class="cv-desc"><li>Eligible to apply to the bodies of French university professors and lecturers.</li></ul>
-<p class="cv-place">French National Council of Universities (CNU)</p>
-</div>
 </div>
 
-<div class="cv-item">
-<div class="cv-date"><span>2020 - 2024</span></div>
-<div class="cv-details">
-<h4>PhD in Physics: Lasers, Matter and Nanosciences</h4>
-<ul class="cv-desc"><li>Numerical simulations of confined Brownian motion.</li></ul>
-<p class="cv-place">École Doctorale des Sciences de l'Ingénieur, University of Bordeaux</p>
-</div>
-</div>
-
-<div class="cv-item">
-<div class="cv-date"><span>2019 - 2020</span></div>
-<div class="cv-details">
-<h4>1st year of Master in Applied Mathematics</h4>
-<ul class="cv-desc"><li>Numerical simulations, high performance computation and partial differential equations.</li></ul>
-<p class="cv-place">University of Bordeaux</p>
-</div>
-</div>
-
-<div class="cv-item">
-<div class="cv-date"><span>2018 - 2019</span></div>
-<div class="cv-details">
-<h4>Master "Agrégation de Physique"</h4>
-<ul class="cv-desc"><li>General physics - Preparation to "Agrégation de Physique" French competitive exam.</li></ul>
-<p class="cv-place">University of Bordeaux</p>
-</div>
-</div>
-
-<div class="cv-item">
-<div class="cv-date"><span>2017 - 2018</span></div>
-<div class="cv-details">
-<h4>Master's degree in Physics: Lasers, Matter and Nanosciences</h4>
-<ul class="cv-desc"><li>Soft matter, Condensed Matter, Biophysics, Nanophysics, Optics and Lasers.</li></ul>
-<p class="cv-place">University of Bordeaux</p>
-</div>
-</div>
-
-<div class="cv-item">
-<div class="cv-date"><span>2015 - 2016</span></div>
-<div class="cv-details">
-<h4>Bachelor's degree in Physics</h4>
-<ul class="cv-desc"><li>Mechanics, Relativity, Quantum Physics, Mathematics for Physics, Nuclear Physics, Electronics, Electromagnetism, Fluid Physics, Numerical methods, Wave optics and diffraction.</li></ul>
-<p class="cv-place">University of Bordeaux</p>
-</div>
-</div>
-
-<div class="cv-item">
-<div class="cv-date"><span>2013 - 2014</span></div>
-<div class="cv-details">
-<h4>Two years of Bachelor's degree in Physics-Chemistry</h4>
-<ul class="cv-desc"><li>Thermodynamics, Atomic structure, Mechanics, Quantum Physics, Optics, Electronics, Organic Chemistry and Inorganic Chemistry.</li></ul>
-<p class="cv-place">University of Bordeaux</p>
-</div>
-</div>
-</div>
-
-<div class="cv-card">
-<h3 class="cv-section-title">Formations &amp; Training</h3>
-
-<div class="cv-item">
-<div class="cv-date"><span>2026</span></div>
+<!-- 3. EDUCATION (2 COLONNES) -->
