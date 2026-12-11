@@ -39,7 +39,7 @@ social: true
     height: 100%;
     object-fit: cover;
     /* Ajuste le recadrage : 1ère valeur = gauche/droite, 2ème valeur = haut/bas */
-    object-position: 50% 60%;
+    object-position: 50% 10%;
     filter: brightness(0.8);
     z-index: 1;
   }
