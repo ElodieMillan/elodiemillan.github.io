@@ -1,173 +1,205 @@
-- title: Academic experiences
-  type: time_table
-  contents:
-    - title: Postdoctoral fellow
-      institution: CNRS, Laboratoire Interdisciplinaire de Physique (LIPHY), University of Grenoble-Alpes
-      year: 2025 - Now
-      description:
-        - Coupled transport in nanoconfined electrolytes.
-    - title: Methodological and disciplinary tutoring
-      institution: Cellule Phase, University of Bordeaux
-      year: 2025
-      description:
-        - Support for university students with specific needs and Python code tutoring.
-    - title: Postdoctoral fellow
-      institution: CNRS, Laboratoire Ondes et Matière d'Aquitaine (LOMA), University of Bordeaux
-      year: 2024
-      description:
-        - Microscopic and rheological study of water droplet inclusions in an elastomer (PDMS).
-    - title: PhD
-      institution: LOMA, University of Bordeaux
-      year: 2020 - 2024
-      description:
-        - Numerical simulations of confined Brownian motion.
-    - title: Teaching
-      institution: UF de Physique et UF de Science de l'Ingénieur, University of Bordeaux
-      year: 2020 - 2022
-      description:
-        - Tutorials and lab classes (see Teaching section).
-    - title: Internship Research Lab
-      institution: LOMA, University of Bordeaux
-      year: 2020
-      description:
-        - Brownian particle near a wall.
-    - title: Internship Teaching
-      institution: Lycée Michel-Montaigne, Bordeaux
-      year: 2018 - 2019
-      description:
-        - 'Observation and teaching in "Classes Préparatoires aux Grandes Écoles".'
-    - title: Internship Research Lab
-      institution: LOMA, University of Bordeaux
-      year: 2018
-      description:
-        - Cohesion of active particles at interfaces.
-    - title: Teaching
-      institution: UF de Physique, University of Bordeaux
-      year: 2017 - 2019
-      description:
-        - Jury for the orals of Licence 2 of physics.
-    - title: Internship Research Lab
-      institution: Laboratoire d'Astrophysique de Bordeaux, University of Bordeaux
-      year: 2017
-      description:
-        - Methanol deutered in a region of Orion Nebula.
-    - title: Internship Research Lab
-      institution: Centre Lasers Intenses et Applications, University of Bordeaux
-      year: 2016
-      description:
-        - Laser equation simulations.
+cv:
+  name: Élodie Millan, PhD
+  label: Researcher in Soft Matter & Statistical Physics
+  location: Grenoble, France
+  sections:
+    Academic experiences:
+      - company: CNRS, Laboratoire Interdisciplinaire de Physique (LIPHY), University of Grenoble-Alpes
+        position: Postdoctoral fellow
+        start_date: 2025
+        end_date: present
+        highlights:
+          - Coupled transport in nanoconfined electrolytes.
+      - company: Cellule Phase, University of Bordeaux
+        position: Methodological and disciplinary tutoring
+        start_date: 2025
+        end_date: 2025
+        highlights:
+          - Support for university students with specific needs and Python code tutoring.
+      - company: CNRS, Laboratoire Ondes et Matière d'Aquitaine (LOMA), University of Bordeaux
+        position: Postdoctoral fellow
+        start_date: 2024
+        end_date: 2024
+        highlights:
+          - Microscopic and rheological study of water droplet inclusions in an elastomer (PDMS).
+      - company: LOMA, University of Bordeaux
+        position: PhD
+        start_date: 2020
+        end_date: 2024
+        highlights:
+          - Numerical simulations of confined Brownian motion.
+      - company: UF de Physique et UF de Science de l'Ingénieur, University of Bordeaux
+        position: Teaching
+        start_date: 2020
+        end_date: 2022
+        highlights:
+          - Tutorials and lab classes (see Teaching section).
+      - company: LOMA, University of Bordeaux
+        position: Internship Research Lab
+        start_date: 2020
+        end_date: 2020
+        highlights:
+          - Brownian particle near a wall.
+      - company: Lycée Michel-Montaigne, Bordeaux
+        position: Internship Teaching
+        start_date: 2018
+        end_date: 2019
+        highlights:
+          - Observation and teaching in Classes Préparatoires aux Grandes Écoles.
+      - company: LOMA, University of Bordeaux
+        position: Internship Research Lab
+        start_date: 2018
+        end_date: 2018
+        highlights:
+          - Cohesion of active particles at interfaces.
+      - company: UF de Physique, University of Bordeaux
+        position: Teaching
+        start_date: 2017
+        end_date: 2019
+        highlights:
+          - Jury for the orals of Licence 2 of physics.
+      - company: Laboratoire d'Astrophysique de Bordeaux, University of Bordeaux
+        position: Internship Research Lab
+        start_date: 2017
+        end_date: 2017
+        highlights:
+          - Methanol deutered in a region of Orion Nebula.
+      - company: Centre Lasers Intenses et Applications, University of Bordeaux
+        position: Internship Research Lab
+        start_date: 2016
+        end_date: 2016
+        highlights:
+          - Laser equation simulations.
 
-- title: Education
-  type: time_table
-  contents:
-    - title: Qualification de droit commun
-      institution: French National Council of Universities (CNU)
-      year: 2025
-      description:
-        - Eligible to apply to the bodies of French university professors and lecturers.
-    - title: "PhD in Physics: Lasers, Matter and Nanosciences"
-      institution: École Doctorale des Sciences de l'Ingénieur, University of Bordeaux
-      year: 2020 - 2024
-      description:
-        - Numerical simulations of confined Brownian motion.
-    - title: 1st year of Master in Applied Mathematics
-      institution: University of Bordeaux
-      year: 2019 - 2020
-      description:
-        - Numerical simulations, high performance computation and partial differential equations.
-    - title: 'Master "Agrégation de Physique"'
-      institution: University of Bordeaux
-      year: 2018 - 2019
-      description:
-        - 'General physics - Preparation to "Agrégation de Physique" French competitive exam.'
-    - title: "Master's degree in Physics: Lasers, Matter and Nanosciences"
-      institution: University of Bordeaux
-      year: 2017 - 2018
-      description:
-        - Soft matter, Condensed Matter, Biophysics, Nanophysics, Optics and Lasers.
-    - title: Bachelor's degree in Physics
-      institution: University of Bordeaux
-      year: 2015 - 2016
-      description:
-        - Mechanics, Relativity, Quantum Physics, Mathematics for Physics, Nuclear Physics, Electronics, Electromagnetism, Fluid Physics, Numerical methods, Wave optics and diffraction.
-    - title: Two years of Bachelor's degree in Physics-Chemistry
-      institution: University of Bordeaux
-      year: 2013 - 2014
-      description:
-        - Thermodynamics, Atomic structure, Mechanics, Quantum Physics, Optics, Electronics, Organic Chemistry and Inorganic Chemistry.
+    Education:
+      - institution: French National Council of Universities (CNU)
+        area: Qualification de droit commun
+        study_type: Qualification
+        start_date: 2025
+        end_date: 2025
+        highlights:
+          - Eligible to apply to the bodies of French university professors and lecturers.
+      - institution: École Doctorale des Sciences de l'Ingénieur, University of Bordeaux
+        area: "Physics: Lasers, Matter and Nanosciences"
+        study_type: PhD
+        start_date: 2020
+        end_date: 2024
+        highlights:
+          - Numerical simulations of confined Brownian motion.
+      - institution: University of Bordeaux
+        area: Applied Mathematics (1st year of Master)
+        study_type: Master
+        start_date: 2019
+        end_date: 2020
+        highlights:
+          - Numerical simulations, high performance computation and partial differential equations.
+      - institution: University of Bordeaux
+        area: Agrégation de Physique
+        study_type: Master
+        start_date: 2018
+        end_date: 2019
+        highlights:
+          - General physics - Preparation to Agrégation de Physique French competitive exam.
+      - institution: University of Bordeaux
+        area: "Physics: Lasers, Matter and Nanosciences"
+        study_type: Master's degree
+        start_date: 2017
+        end_date: 2018
+        highlights:
+          - Soft matter, Condensed Matter, Biophysics, Nanophysics, Optics and Lasers.
+      - institution: University of Bordeaux
+        area: Physics
+        study_type: Bachelor's degree
+        start_date: 2015
+        end_date: 2016
+        highlights:
+          - Mechanics, Relativity, Quantum Physics, Mathematics for Physics, Nuclear Physics, Electronics, Electromagnetism, Fluid Physics, Numerical methods, Wave optics and diffraction.
+      - institution: University of Bordeaux
+        area: Physics-Chemistry
+        study_type: Two years of Bachelor's degree
+        start_date: 2013
+        end_date: 2014
+        highlights:
+          - Thermodynamics, Atomic structure, Mechanics, Quantum Physics, Optics, Electronics, Organic Chemistry and Inorganic Chemistry.
 
-- title: Formations & Training
-  type: time_table
-  contents:
-    - title: WE Heraeus School
-      institution: Les Houches
-      year: 2026
-      description:
-        - Nonequilibrium physics in nanoconfinement.
-    - title: Research ethics
-      institution: University of Lyon
-      year: 2023
-      description:
-        - Training in research ethics and scientific integrity.
-    - title: Group dynamics in teaching situations
-      institution: University of Bordeaux
-      year: 2023
-      description:
-        - Prepare the professional future of doctoral students in both the public and private sectors.
-    - title: University pedagogy Course B
-      institution: University of Bordeaux
-      year: 2023
-      description:
-        - Training through teaching.
-    - title: Scientific integrity in research professions
-      institution: University of Bordeaux
-      year: 2021
-      description:
-        - Training in research ethics and scientific integrity.
-    - title: History and epistemology of science seminar
-      institution: University of Bordeaux
-      year: 2021
-      description:
-        - Strengthen the scientific culture of doctoral students in their disciplinary or interdisciplinary field.
+    Formations & Training:
+      - company: Les Houches
+        position: WE Heraeus School
+        start_date: 2026
+        end_date: 2026
+        highlights:
+          - Nonequilibrium physics in nanoconfinement.
+      - company: University of Lyon
+        position: Research ethics
+        start_date: 2023
+        end_date: 2023
+        highlights:
+          - Training in research ethics and scientific integrity.
+      - company: University of Bordeaux
+        position: Group dynamics in teaching situations
+        start_date: 2023
+        end_date: 2023
+        highlights:
+          - Prepare the professional future of doctoral students in both the public and private sectors.
+      - company: University of Bordeaux
+        position: University pedagogy Course B
+        start_date: 2023
+        end_date: 2023
+        highlights:
+          - Training through teaching.
+      - company: University of Bordeaux
+        position: Scientific integrity in research professions
+        start_date: 2021
+        end_date: 2021
+        highlights:
+          - Training in research ethics and scientific integrity.
+      - company: University of Bordeaux
+        position: History and epistemology of science seminar
+        start_date: 2021
+        end_date: 2021
+        highlights:
+          - Strengthen the scientific culture of doctoral students in their disciplinary or interdisciplinary field.
 
-- title: Teaching
-  type: time_table
-  contents:
-    - title: Teaching Assistant (65 hours)
-      institution: University of Bordeaux
-      year: 2021 - 2022
-      description:
-        - "Scientific complements for chemistry: Tutorials of mathematics methods (13 hours), 2nd year of Bachelor's Chemistry."
-        - "Structures and vibrations: Tutorials and lab classes of vibrating mechanics (32 hours), 3rd year of Bachelor's IMSAT Engineering."
-        - "Electromagnetism: Tutorials and lab classes of electrostatics and magnetostatics (16 hours), 3rd year of Bachelor's Physics."
-        - "Mechanical system at equilibrium: Tutorials of calorimetry (16 hours), 1st year of Bachelor's IMSAT Engineering."
-    - title: Teaching Assistant (65 hours)
-      institution: University of Bordeaux
-      year: 2020 - 2021
-      description:
-        - "Scientific complements for chemistry: Tutorials of mathematics methods (13 hours), 2nd year of Bachelor's Chemistry."
-        - "Structures and vibrations: Tutorials and lab classes of vibrating mechanics (32 hours), 3rd year of Bachelor's IMSAT Engineering."
-        - "General Physics: Lab class in optics basics (12 hours), 1st year of Bachelor's Life and Earth Sciences."
-        - "Thermodynamics and Relativity: Lab class of thermodynamics (8 hours), 2nd year of Bachelor's Physics."
+    Teaching:
+      - company: University of Bordeaux
+        position: Teaching Assistant (65 hours)
+        start_date: 2021
+        end_date: 2022
+        highlights:
+          - "Scientific complements for chemistry: Tutorials of mathematics methods (13 hours), 2nd year of Bachelor's Chemistry."
+          - "Structures and vibrations: Tutorials and lab classes of vibrating mechanics (32 hours), 3rd year of Bachelor's IMSAT Engineering."
+          - "Electromagnetism: Tutorials and lab classes of electrostatics and magnetostatics (16 hours), 3rd year of Bachelor's Physics."
+          - "Mechanical system at equilibrium: Tutorials of calorimetry (16 hours), 1st year of Bachelor's IMSAT Engineering."
+      - company: University of Bordeaux
+        position: Teaching Assistant (65 hours)
+        start_date: 2020
+        end_date: 2021
+        highlights:
+          - "Scientific complements for chemistry: Tutorials of mathematics methods (13 hours), 2nd year of Bachelor's Chemistry."
+          - "Structures and vibrations: Tutorials and lab classes of vibrating mechanics (32 hours), 3rd year of Bachelor's IMSAT Engineering."
+          - "General Physics: Lab class in optics basics (12 hours), 1st year of Bachelor's Life and Earth Sciences."
+          - "Thermodynamics and Relativity: Lab class of thermodynamics (8 hours), 2nd year of Bachelor's Physics."
 
-- title: Other experiences
-  type: time_table
-  contents:
-    - title: Scientific Illustration & Graphic Design
-      institution: LOMA, University of Bordeaux
-      year: 2021 - 2024
-      description:
-        - Creation of covers and logo design for scientific articles and projects.
-    - title: Workshop Organization
-      institution: LOMA, University of Bordeaux
-      year: 2020 - 2024
-      description:
-        - Organisation of poster sessions.
-    - title: Volunteering for the 80th anniversary of the CNRS
-      institution: CapSciences, Bordeaux
-      year: 2019
-    - title: Volunteering to promote the physics sector
-      institution: University of Bordeaux
-      year: 2017 - 2022
-      description:
-        - '"Forum des Masters", Interns conference, Doctoral school day.'
+    Other experiences:
+      - company: LOMA, University of Bordeaux
+        position: Scientific Illustration & Graphic Design
+        start_date: 2021
+        end_date: 2024
+        highlights:
+          - Creation of covers and logo design for scientific articles and projects.
+      - company: LOMA, University of Bordeaux
+        position: Workshop Organization
+        start_date: 2020
+        end_date: 2024
+        highlights:
+          - Organisation of poster sessions.
+      - company: CapSciences, Bordeaux
+        position: Volunteering for the 80th anniversary of the CNRS
+        start_date: 2019
+        end_date: 2019
+      - company: University of Bordeaux
+        position: Volunteering to promote the physics sector
+        start_date: 2017
+        end_date: 2022
+        highlights:
+          - Forum des Masters, Interns conference, Doctoral school day.
