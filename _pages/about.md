@@ -42,33 +42,39 @@ social: true
   }
 
   /* Positionné tout à droite et à 1/3 du haut de la bannière */
-  .home-hero-content {
-    position: absolute;
-    top: 28%; /* Place le bloc au tiers supérieur */
-    right: 3.5rem; /* Colle le bloc à droite (ajustez la marge ici) */
-    z-index: 2;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 2rem;
-  }
+.home-hero-content {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  right: 3.5rem;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
 
-  @media (max-width: 768px) {
-  .home-hero-banner {
-    height: auto;
-    padding: 3rem 1rem;
-    display: flex;
-    justify-content: center;
-  }
-  .home-hero-content {
-    position: absolute;
-    top: 16%;
-    right: 3.5rem;
-    z-index: 2;
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-  }
+@media (max-width: 768px) {
+.home-hero-banner {
+  height: auto;
+  padding: 3rem 1rem;
+  display: flex;
+  justify-content: center;
+}
+.home-hero-content {
+  position: static;
+  transform: none;
+  flex-direction: column-reverse;
+  justify-content: center;
+  text-align: center;
+  gap: 1.2rem;
+}
+.home-hero-avatar {
+  width: 180px !important;
+  height: 210px !important;
+}
+}
+
+    
   .home-hero-title {
     text-align: center;
     font-size: 2.1rem;
