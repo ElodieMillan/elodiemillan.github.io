@@ -102,7 +102,6 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 </p>
 </div>
 
-<!-- 1. ACADEMIC EXPERIENCES -->
 <div class="cv-card">
 <h3 class="cv-section-title">Academic experiences</h3>
 
@@ -206,7 +205,6 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 </div>
 </div>
 
-<!-- 2. EDUCATION -->
 <div class="cv-card">
 <h3 class="cv-section-title">Education</h3>
 
@@ -274,5 +272,8 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 </div>
 </div>
 
-<!-- 3. FORMATIONS & TRAINING -->
 <div class="cv-card">
+<h3 class="cv-section-title">Formations &amp; Training</h3>
+
+<div class="cv-item">
+<div class="cv-date"><span>2026</span></div>
