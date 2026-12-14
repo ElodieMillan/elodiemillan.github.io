@@ -10,51 +10,53 @@ description:
 <style>
 .post-header { display: none !important; }
 
-/* Conteneur alignant le titre dégradé et la grande gouttelette */
+/* Ligne d'en-tête : gouttelette à gauche + titre dégradé à droite */
 .sec-header-row {
-  display: flex;
-  align-items: flex-end;
-  gap: 1.5rem;
-  margin: 3rem 0 -1.8rem 0; /* Fait légèrement chevaucher la gouttelette sur la carte du dessous */
-  position: relative;
-  z-index: 2;
-  scroll-margin-top: 5.5rem;
+display: flex;
+align-items: flex-end;
+gap: 1.5rem;
+margin: 3rem 0 -2rem 1.2rem; /* Chevauche le coin supérieur gauche du bloc */
+position: relative;
+z-index: 2;
+scroll-margin-top: 5.5rem;
 }
 
 .sec-header-row .sec-heading {
-  margin: 0 0 2.2rem 0 !important;
+margin: 0 0 2.4rem 0 !important;
 }
 
-/* Grande illustration recadrée en forme de gouttelette organique (comme sur la capture) */
+/* Grande gouttelette à gauche */
 .sec-droplet-img {
-  width: 185px !important;
-  height: 215px !important;
-  max-width: none !important;
-  object-fit: cover !important;
-  border-radius: 46% 54% 58% 42% / 44% 40% 60% 56% !important;
-  border: 2px solid rgba(200, 162, 255, 0.45);
-  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
-  flex-shrink: 0;
-  transition: transform 0.25s ease;
+width: 175px !important;
+height: 205px !important;
+max-width: none !important;
+object-fit: cover !important;
+border-radius: 46% 54% 58% 42% / 44% 40% 60% 56% !important;
+border: 2px solid rgba(200, 162, 255, 0.45);
+box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+flex-shrink: 0;
+transition: transform 0.25s ease;
 }
 
 .sec-droplet-img:hover {
-  transform: scale(1.05);
+transform: scale(1.05);
 }
 
-  @media (max-width: 768px) {
-  .sec-header-row {
-    flex-direction: column;
-    align-items: flex-start;
-    margin: 2rem 0 1rem 0;
-  }
-  .sec-header-row .sec-heading {
-    margin: 0 !important;
-  }
-  .sec-droplet-img {
-    width: 140px !important;
-    height: 165px !important;
-  }
+/* Ajoute un léger espace en haut des cartes pour ne pas masquer le texte sous la goutte */
+.about-full-box,
+.cards-grid-2 {
+padding-top: 2.2rem;
+}
+
+@media (max-width: 768px) {
+.sec-header-row {
+flex-direction: column;
+align-items: flex-start;
+margin: 2rem 0 1rem 0;
+}
+.sec-header-row .sec-heading { margin: 0 !important; }
+.sec-droplet-img { width: 135px !important; height: 160px !important; }
+.about-full-box, .cards-grid-2 { padding-top: 1.5rem; }
 }
   
 /* Structure globale avec sommaire latéral fixe */
