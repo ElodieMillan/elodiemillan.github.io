@@ -296,7 +296,7 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 <!-- Exemple pour Academic Experiences -->
 <div id="academic-experiences" class="sec-header-row">
 <h2 class="sec-heading">Academic Experiences</h2>
-<img src="{{ '/assets/img/Scientist.jpg' | relative_url }}" alt="Academic Experiences" class="sec-droplet-img" data-zoomable>
+<img src="{{ '/assets/img/Scientist.png' | relative_url }}" alt="Academic Experiences" class="sec-droplet-img" data-zoomable>
 </div>
 
 <!-- Exemple pour Education -->
