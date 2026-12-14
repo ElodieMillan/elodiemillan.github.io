@@ -313,9 +313,61 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 
 <!-- Exemple pour Academic Experiences -->
 <div id="academic-experiences" class="sec-header-row">
-<h2 class="sec-heading">Academic Experiences</h2>
 <img src="{{ '/assets/img/Scientist.png' | relative_url }}" alt="Academic Experiences" class="sec-droplet-img" data-zoomable>
-  
+<h2 class="sec-heading">Academic Experiences</h2>
+  </div>
+  <div class="section-box">
+  <div class="cards-grid-2">
+  <!-- Vos cartes .info-card ici -->
+  <div class="info-card">
+<div>
+<div class="info-card-top"><h4>Postdoctoral fellow</h4><span class="pill-date">2025 – Now</span></div>
+<p class="info-card-desc">Coupled transport in nanoconfined electrolytes using a dynamic Surface Force Apparatus (dSFA).</p>
+</div>
+<p class="info-card-place">CNRS, Laboratoire Interdisciplinaire de Physique (LIPHY), Univ. Grenoble-Alpes</p>
+</div>
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Methodological &amp; disciplinary tutoring</h4><span class="pill-date">2025</span></div>
+<p class="info-card-desc">Support for university students with specific needs and Python code tutoring.</p>
+</div>
+<p class="info-card-place">Cellule Phase, University of Bordeaux</p>
+</div>
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Postdoctoral fellow</h4><span class="pill-date">2024</span></div>
+<p class="info-card-desc">Microscopic and rheological study of water droplet inclusions in an elastomer (PDMS).</p>
+</div>
+<p class="info-card-place">CNRS, Laboratoire Ondes et Matière d'Aquitaine (LOMA), Univ. Bordeaux</p>
+</div>
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>PhD Researcher</h4><span class="pill-date">2020 – 2024</span></div>
+<p class="info-card-desc">Numerical simulations of confined Brownian motion between rigid walls.</p>
+</div>
+<p class="info-card-place">LOMA, University of Bordeaux</p>
+</div>
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Teaching Assistant</h4><span class="pill-date">2020 – 2022</span></div>
+<p class="info-card-desc">Tutorials and lab classes in physics and engineering (65h/year).</p>
+</div>
+<p class="info-card-place">UF de Physique et UF de Science de l'Ingénieur, Univ. Bordeaux</p>
+</div>
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Research Internships (M2, M1, L3, L2)</h4><span class="pill-date">2016 – 2020</span></div>
+<p class="info-card-desc">Brownian particle near a wall (2020), Active particles at interfaces (2018), Deuterated methanol in Orion Nebula (2017), Laser simulations (2016).</p>
+</div>
+<p class="info-card-place">LOMA, LAB &amp; CELIA, University of Bordeaux</p>
+</div>
+
+  </div>
 </div>
 
 <!-- Exemple pour Education -->
