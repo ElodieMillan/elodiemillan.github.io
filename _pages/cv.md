@@ -10,34 +10,51 @@ description:
 <style>
 .post-header { display: none !important; }
 
-/* Conteneur alignant le titre dégradé et la gouttelette côte à côte */
+/* Conteneur alignant le titre dégradé et la grande gouttelette */
 .sec-header-row {
   display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin: 2.5rem 0 1.4rem 0;
+  align-items: flex-end;
+  gap: 1.5rem;
+  margin: 3rem 0 -1.8rem 0; /* Fait légèrement chevaucher la gouttelette sur la carte du dessous */
+  position: relative;
+  z-index: 2;
   scroll-margin-top: 5.5rem;
 }
 
-/* Ajuste le titre pour qu'il s'aligne proprement avec l'image */
 .sec-header-row .sec-heading {
-  margin: 0 !important;
+  margin: 0 0 2.2rem 0 !important;
 }
 
-/* Petite image recadrée en forme de gouttelette organique */
+/* Grande illustration recadrée en forme de gouttelette organique (comme sur la capture) */
 .sec-droplet-img {
-  width: 52px !important;
-  height: 60px !important;
+  width: 185px !important;
+  height: 215px !important;
+  max-width: none !important;
   object-fit: cover !important;
-  border-radius: 42% 58% 60% 40% / 45% 42% 58% 55% !important;
-  border: 1.5px solid rgba(200, 162, 255, 0.5);
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  border-radius: 46% 54% 58% 42% / 44% 40% 60% 56% !important;
+  border: 2px solid rgba(200, 162, 255, 0.45);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
   flex-shrink: 0;
   transition: transform 0.25s ease;
 }
 
 .sec-droplet-img:hover {
-  transform: scale(1.12);
+  transform: scale(1.05);
+}
+
+  @media (max-width: 768px) {
+  .sec-header-row {
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 2rem 0 1rem 0;
+  }
+  .sec-header-row .sec-heading {
+    margin: 0 !important;
+  }
+  .sec-droplet-img {
+    width: 140px !important;
+    height: 165px !important;
+  }
 }
   
 /* Structure globale avec sommaire latéral fixe */
