@@ -10,6 +10,36 @@ description:
 <style>
 .post-header { display: none !important; }
 
+/* Conteneur alignant le titre dégradé et la gouttelette côte à côte */
+.sec-header-row {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 2.5rem 0 1.4rem 0;
+  scroll-margin-top: 5.5rem;
+}
+
+/* Ajuste le titre pour qu'il s'aligne proprement avec l'image */
+.sec-header-row .sec-heading {
+  margin: 0 !important;
+}
+
+/* Petite image recadrée en forme de gouttelette organique */
+.sec-droplet-img {
+  width: 52px !important;
+  height: 60px !important;
+  object-fit: cover !important;
+  border-radius: 42% 58% 60% 40% / 45% 42% 58% 55% !important;
+  border: 1.5px solid rgba(200, 162, 255, 0.5);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
+  flex-shrink: 0;
+  transition: transform 0.25s ease;
+}
+
+.sec-droplet-img:hover {
+  transform: scale(1.12);
+}
+  
 /* Structure globale avec sommaire latéral fixe */
 .portfolio-layout {
   width: 97vw !important;
@@ -195,7 +225,6 @@ description:
 }
 </style>
 
-
 <div class="portfolio-layout">
 
 <!-- SOMMAIRE CLIQUABLE À GAUCHE -->
@@ -216,7 +245,25 @@ description:
 <div>
 
 <!-- 1. ABOUT ME + ILLUSTRATION -->
-<h2 id="about-me" class="sec-heading">About Me</h2>
+<!-- Exemple pour About Me -->
+<div id="about-me" class="sec-header-row">
+<h2 class="sec-heading">About Me</h2>
+<img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="About Me" class="sec-droplet-img" data-zoomable>
+</div>
+
+<!-- Exemple pour Academic Experiences -->
+<div id="academic-experiences" class="sec-header-row">
+<h2 class="sec-heading">Academic Experiences</h2>
+<img src="{{ '/assets/img/art/CoverPNASLagoin.webp' | relative_url }}" alt="Academic Experiences" class="sec-droplet-img" data-zoomable>
+</div>
+
+<!-- Exemple pour Education -->
+<div id="education" class="sec-header-row">
+<h2 class="sec-heading">Education</h2>
+<img src="{{ '/assets/img/art/bullesPNAS.png' | relative_url }}" alt="Education" class="sec-droplet-img" data-zoomable>
+</div>
+
+
 <div class="about-hero-grid">
 <div>
 <p>
