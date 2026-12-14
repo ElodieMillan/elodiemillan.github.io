@@ -4,188 +4,30 @@ permalink: /cv/
 title: CV & Background
 nav: true
 nav_order: 2
-description: 
 ---
 
 <style>
 .post-header { display: none !important; }
-
-/* Structure globale avec sommaire latéral fixe */
-.portfolio-layout {
-  display: grid;
-  grid-template-columns: 230px 1fr;
-  gap: 2.5rem;
-  align-items: start;
-  margin-top: 1rem;
+.wide-cv {
+  width: 96vw; position: relative; left: 50%; transform: translateX(-50%);
+  display: grid; grid-template-columns: 210px 1fr; gap: 3rem; align-items: start;
 }
-
-/* Sommaire latéral cliquable */
-.portfolio-sidebar {
-  position: sticky;
-  top: 5.5rem;
-  background: rgba(255, 255, 255, 0.03);
-  border: 1px solid #424246;
-  border-radius: 10px;
-  padding: 1.4rem;
-}
-.portfolio-sidebar-title {
-  font-size: 0.85rem;
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: #9adbbf;
-  font-weight: 700;
-  margin-bottom: 1rem;
-}
-.portfolio-nav {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 0.55rem;
-}
-.portfolio-nav a {
-  display: block;
-  padding: 0.4rem 0.7rem;
-  border-radius: 6px;
-  color: #d0d0d8 !important;
-  text-decoration: none !important;
-  font-size: 0.92rem;
-  transition: all 0.2s ease;
-  border-left: 2px solid transparent;
-}
-.portfolio-nav a:hover {
-  background: rgba(200, 162, 255, 0.1);
-  color: #c8a2ff !important;
-  border-left-color: #c8a2ff;
-}
-
-/* Titres de sections */
-.sec-heading {
-  font-size: 1.85rem;
-  font-weight: 700;
-  background: linear-gradient(90deg, #c8a2ff 0%, #9adbbf 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  display: inline-block;
-  margin: 0 0 1.4rem 0;
-  scroll-margin-top: 5.5rem;
-}
-
-/* Bloc About Me avec illustration à droite */
-.about-hero-grid {
-  display: grid;
-  grid-template-columns: 1.35fr 0.85fr;
-  gap: 2rem;
-  background: rgba(255, 255, 255, 0.025);
-  border: 1px solid #424246;
-  border-radius: 12px;
-  padding: 2rem;
-  margin-bottom: 3rem;
-  align-items: center;
-}
-.about-hero-grid p {
-  text-align: justify !important;
-  font-size: 1.02rem;
-  line-height: 1.75;
-  margin-bottom: 1rem;
-}
-.about-hero-grid p:last-child { margin-bottom: 0; }
-.about-visual-box {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-.about-visual-box img {
-  width: 100%;
-  border-radius: 8px;
-  border: 1px solid rgba(200, 162, 255, 0.25);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
-}
-.about-visual-caption {
-  font-size: 0.82rem;
-  color: #a8a8b3;
-  text-align: center;
-  font-style: italic;
-}
-
-/* Grille 2 colonnes pour les cartes d'expérience et formation */
-.cards-grid-2 {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 1.3rem;
-  margin-bottom: 3rem;
-}
-.info-card {
-  background: rgba(255, 255, 255, 0.025);
-  border: 1px solid #424246;
-  border-radius: 10px;
-  padding: 1.4rem 1.5rem;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  transition: transform 0.2s ease, border-color 0.2s ease;
-}
-.info-card:hover {
-  border-color: rgba(200, 162, 255, 0.5);
-  transform: translateY(-2px);
-}
-.info-card-top {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 0.8rem;
-  margin-bottom: 0.7rem;
-}
-.info-card h4 {
-  font-size: 1.08rem;
-  font-weight: 600;
-  color: #ffffff;
-  margin: 0;
-  line-height: 1.35;
-}
-.pill-date {
-  background: #76609A;
-  color: #ffffff;
-  font-size: 0.78rem;
-  font-weight: 600;
-  padding: 0.22rem 0.6rem;
-  border-radius: 20px;
-  white-space: nowrap;
-  flex-shrink: 0;
-}
-.info-card-desc {
-  font-size: 0.95rem;
-  color: #dcdce2;
-  line-height: 1.55;
-  margin: 0 0 0.8rem 0;
-}
-.info-card-place {
-  font-size: 0.85rem;
-  color: #9adbbf;
-  font-style: italic;
-  margin: 0;
-  padding-top: 0.6rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
-}
-
-/* Liste compacte à puces pour Teaching */
-.teaching-list {
-  margin: 0.5rem 0 0.8rem 0;
-  padding-left: 1.1rem;
-  font-size: 0.92rem;
-  color: #dcdce2;
-  line-height: 1.5;
-}
-.teaching-list li { margin-bottom: 0.35rem; }
-
-@media (max-width: 900px) {
-  .portfolio-layout { grid-template-columns: 1fr; }
-  .portfolio-sidebar { position: static; }
-  .portfolio-nav { flex-direction: row; flex-wrap: wrap; }
-  .about-hero-grid, .cards-grid-2 { grid-template-columns: 1fr; }
-}
+.cv-nav { position: sticky; top: 5.5rem; background: rgba(255,255,255,0.03); border: 1px solid #424246; border-radius: 10px; padding: 1.2rem; }
+.cv-nav ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.45rem; }
+.cv-nav a { color: #d0d0d8 !important; text-decoration: none !important; font-size: 0.92rem; display: block; padding: 0.35rem 0.6rem; border-radius: 5px; }
+.cv-nav a:hover { background: rgba(200,162,255,0.12); color: #c8a2ff !important; }
+.sec-title { font-size: 1.85rem; font-weight: 700; background: linear-gradient(90deg, #c8a2ff, #9adbbf); -webkit-background-clip: text; -webkit-text-fill-color: transparent; display: inline-block; margin: 2.2rem 0 1.2rem 0; scroll-margin-top: 5.5rem; }
+.about-box { background: rgba(255,255,255,0.025); border: 1px solid #424246; border-left: 4px solid #c8a2ff; border-radius: 8px; padding: 1.8rem 2.2rem; }
+.about-box p { text-align: justify !important; font-size: 1.05rem; line-height: 1.75; margin-bottom: 1rem; }
+.cv-list { background: rgba(255,255,255,0.02); border: 1px solid #424246; border-radius: 10px; padding: 1.5rem 2rem; }
+.cv-row { display: grid; grid-template-columns: 120px 1fr 95px; gap: 1.5rem; align-items: center; padding: 1.1rem 0; border-bottom: 1px solid rgba(255,255,255,0.07); }
+.cv-row:last-child { border-bottom: none; padding-bottom: 0; }
+.cv-date { background: #76609A; color: #fff; font-size: 0.8rem; font-weight: 600; padding: 0.25rem 0.6rem; border-radius: 5px; text-align: center; }
+.cv-row h4 { font-size: 1.08rem; font-weight: 600; color: #fff; margin: 0 0 0.3rem 0; }
+.cv-row p, .cv-row ul { margin: 0 0 0.3rem 0; font-size: 0.96rem; color: #dcdce2; }
+.cv-place { font-style: italic; color: #9adbbf !important; font-size: 0.88rem !important; margin: 0 !important; }
+.cv-thumb { width: 95px; height: 95px; object-fit: cover; border-radius: 8px; border: 1px solid rgba(200,162,255,0.25); }
+@media (max-width: 900px) { .wide-cv { width: 100%; position: static; transform: none; grid-template-columns: 1fr; } .cv-nav { position: static; } .cv-row { grid-template-columns: 1fr; } }
 </style>
 
 <div class="portfolio-layout">
