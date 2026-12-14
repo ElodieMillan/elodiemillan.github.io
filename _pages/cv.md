@@ -236,13 +236,6 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 </p>
 </div>
 
-<!-- Colonne illustration : remplacez par vos schémas scientifiques -->
-<div class="about-visual-box">
-<img src="{{ '/assets/img/art/bullesPNAS.png' | relative_url }}" alt="Soft matter illustration" data-zoomable>
-<div class="about-visual-caption">Microdroplets &amp; soft matter interfaces (Scientific illustration)</div>
-<img src="{{ '/assets/img/art/CoverPNASLagoin.webp' | relative_url }}" alt="Confined transport illustration" data-zoomable>
-<div class="about-visual-caption">Confined transport &amp; hydrodynamics</div>
-</div>
 </div>
 
 <!-- 2. ACADEMIC EXPERIENCES (2 COLONNES) -->
