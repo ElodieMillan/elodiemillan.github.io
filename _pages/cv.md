@@ -12,21 +12,28 @@ description:
 
 /* Structure globale avec sommaire latéral fixe */
 .portfolio-layout {
+  width: 97vw !important;
+  max-width: none !important;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
   display: grid;
-  grid-template-columns: 230px 1fr;
+  grid-template-columns: 215px 1fr;
   gap: 2.5rem;
   align-items: start;
   margin-top: 1rem;
+  padding-right: 1.5rem;
 }
 
 /* Sommaire latéral cliquable */
 .portfolio-sidebar {
   position: sticky;
   top: 5.5rem;
+  margin-left: 0;
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid #424246;
   border-radius: 10px;
-  padding: 1.4rem;
+  padding: 1.3rem;
 }
 .portfolio-sidebar-title {
   font-size: 0.85rem;
