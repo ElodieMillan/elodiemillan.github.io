@@ -242,6 +242,24 @@ margin: 2rem 0 1rem 0;
   .portfolio-nav { flex-direction: row; flex-wrap: wrap; }
   .about-hero-grid, .cards-grid-2 { grid-template-columns: 1fr; }
 }
+
+  /* Grand encadré uniforme pour chaque rubrique (identique à About Me) */
+.section-box {
+background: rgba(255, 255, 255, 0.025);
+border: 1px solid #424246;
+border-left: 4px solid #c8a2ff;
+border-radius: 10px;
+padding: 2.6rem 2.2rem 2rem 2.2rem;
+margin-bottom: 3.2rem;
+}
+
+/* Retire la marge basse de la grille à l'intérieur de l'encadré */
+.section-box .cards-grid-2 {
+margin-bottom: 0;
+padding-top: 0;
+}
+
+
 </style>
 
 <div class="portfolio-layout">
@@ -297,9 +315,7 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 <div id="academic-experiences" class="sec-header-row">
 <h2 class="sec-heading">Academic Experiences</h2>
 <img src="{{ '/assets/img/Scientist.png' | relative_url }}" alt="Academic Experiences" class="sec-droplet-img" data-zoomable>
-  <div class="about-hero-grid">
-
-  </div>
+  
 </div>
 
 <!-- Exemple pour Education -->
