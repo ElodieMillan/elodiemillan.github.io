@@ -297,12 +297,66 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 <div id="academic-experiences" class="sec-header-row">
 <h2 class="sec-heading">Academic Experiences</h2>
 <img src="{{ '/assets/img/Scientist.png' | relative_url }}" alt="Academic Experiences" class="sec-droplet-img" data-zoomable>
+  <div class="about-hero-grid">
+
+  </div>
 </div>
 
 <!-- Exemple pour Education -->
 <div id="education" class="sec-header-row">
 <h2 class="sec-heading">Education</h2>
 <img src="{{ '/assets/img/illustration_enseignement.jpg' | relative_url }}" alt="Education" class="sec-droplet-img" data-zoomable>
+  </div>
+  <div class="cards-grid-2">
+  
+  <div class="info-card">
+  <div>
+  <div class="info-card-top"><h4>Qualification de droit commun</h4><span class="pill-date">2025</span></div>
+  <p class="info-card-desc">Eligible to apply to the bodies of French university professors and lecturers (Maître de Conférences).</p>
+  </div>
+  <p class="info-card-place">French National Council of Universities (CNU)</p>
+  </div>
+  
+  <div class="info-card">
+  <div>
+  <div class="info-card-top"><h4>PhD in Physics: Lasers, Matter &amp; Nanosciences</h4><span class="pill-date">2020 – 2024</span></div>
+  <p class="info-card-desc">Numerical simulations of confined Brownian motion.</p>
+  </div>
+  <p class="info-card-place">École Doctorale des Sciences de l'Ingénieur, Univ. Bordeaux</p>
+  </div>
+  
+  <div class="info-card">
+  <div>
+  <div class="info-card-top"><h4>1st year of Master in Applied Mathematics</h4><span class="pill-date">2019 – 2020</span></div>
+  <p class="info-card-desc">Numerical simulations, high-performance computation and partial differential equations.</p>
+  </div>
+  <p class="info-card-place">University of Bordeaux</p>
+  </div>
+  
+  <div class="info-card">
+  <div>
+  <div class="info-card-top"><h4>Master "Agrégation de Physique"</h4><span class="pill-date">2018 – 2019</span></div>
+  <p class="info-card-desc">General physics — Preparation for the French national competitive teaching exam.</p>
+  </div>
+  <p class="info-card-place">University of Bordeaux</p>
+  </div>
+  
+  <div class="info-card">
+  <div>
+  <div class="info-card-top"><h4>Master's degree in Physics</h4><span class="pill-date">2017 – 2018</span></div>
+  <p class="info-card-desc">Lasers, Matter and Nanosciences: Soft matter, Condensed Matter, Biophysics, Nanophysics &amp; Optics.</p>
+  </div>
+  <p class="info-card-place">University of Bordeaux</p>
+  </div>
+  
+  <div class="info-card">
+  <div>
+  <div class="info-card-top"><h4>Bachelor's degree in Physics &amp; Chemistry</h4><span class="pill-date">2013 – 2016</span></div>
+  <p class="info-card-desc">Thermodynamics, Quantum Physics, Fluid Physics, Electromagnetism, Numerical methods &amp; Chemistry.</p>
+  </div>
+  <p class="info-card-place">University of Bordeaux</p>
+  </div>
+
 </div>
 
 
