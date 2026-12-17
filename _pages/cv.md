@@ -283,8 +283,8 @@ padding-top: 0;
 <!-- 1. ABOUT ME + ILLUSTRATION -->
 <!-- Exemple pour About Me -->
 <div id="about-me" class="sec-header-row">
-<h2 class="sec-heading">About Me</h2>
 <img src="{{ '/assets/img/prof_pic.jpg' | relative_url }}" alt="About Me" class="sec-droplet-img" data-zoomable>
+<h2 class="sec-heading">About Me</h2>
 </div>
 
 <div class="about-hero-grid">
@@ -372,8 +372,8 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 
 <!-- Exemple pour Education -->
 <div id="education" class="sec-header-row">
-<h2 class="sec-heading">Education</h2>
 <img src="{{ '/assets/img/illustration_enseignement.jpg' | relative_url }}" alt="Education" class="sec-droplet-img" data-zoomable>
+<h2 class="sec-heading">Education</h2>
   </div>
   <div class="cards-grid-2">
   
