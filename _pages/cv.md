@@ -315,6 +315,22 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 </p>
 </div>
 
+
+<!-- Colonne de droite : illustrations scientifiques -->
+<div class="about-visual-box">
+<!-- Illustration 1 : Schéma de votre thèse (tiré de votre README GitHub) -->
+<img src="https://springernature.com" alt="Confined Brownian motion schematic" data-zoomable>
+<div class="about-visual-caption">Confined Brownian particle between two rigid walls (PhD, 2020–2024)</div>
+
+<!-- Illustration 2 : Gouttes dans le PDMS -->
+<img src="{{ '/assets/img/art/bullesPNAS.png' | relative_url }}" alt="Water microdroplets in PDMS" data-zoomable>
+<div class="about-visual-caption">Water microdroplet nucleation &amp; interfaces (Postdoc, 2024)</div>
+
+<!-- Illustration 3 : Transport nanoconfiné (remplacez le nom de fichier par votre schéma dSFA) -->
+<img src="{{ '/assets/img/art/CoverPNASLagoin.webp' | relative_url }}" alt="Nanoconfined transport" data-zoomable>
+<div class="about-visual-caption">Coupled transport in nanoconfined electrolytes (Postdoc, 2025–Now)</div>
+</div>
+
 </div>
 
 
