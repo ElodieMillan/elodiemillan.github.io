@@ -455,7 +455,7 @@ Illustration of heavy-tailed probability distributions where rare events lead to
 <div>
 <div class="info-card-top"><h4>Teaching Assistant</h4><span class="pill-date">2020 – 2022</span></div>
 <p class="info-card-desc">Tutorials and lab classes in physics and engineering (65h/year),</p>
-  <p class="info-card-desc">See Teaching for more details.</p>
+<p class="info-card-desc">See <a href="#teaching">Teaching</a> for more details.</p>
 </div>
 <p class="info-card-place">UF de Physique et UF de Science de l'Ingénieur, Univ. Bordeaux</p>
 </div>
@@ -541,7 +541,7 @@ Illustration of heavy-tailed probability distributions where rare events lead to
 
 <!-- 4. FORMATIONS & TRAINING -->
 <div id="training" class="sec-header-row">
-<img src="{{ '/assets/img/art/CoverPNASLagoin.webp' | relative_url }}" alt="Formations & Training" class="sec-droplet-img" data-zoomable>
+<img src="{{ '/assets/img/font_fluide.png' | relative_url }}" alt="Formations & Training" class="sec-droplet-img" data-zoomable>
 <h2 class="sec-heading">Formations &amp; Training</h2>
 </div>
 <div class="section-box">
@@ -579,7 +579,7 @@ Illustration of heavy-tailed probability distributions where rare events lead to
 
 <!-- 5. TEACHING -->
 <div id="teaching" class="sec-header-row">
-<img src="{{ '/assets/img/art/bullesPNAS.png' | relative_url }}" alt="Teaching" class="sec-droplet-img" data-zoomable>
+<img src="{{ '/assets/img/illustration_enseignement.jpg' | relative_url }}" alt="Teaching" class="sec-droplet-img" data-zoomable>
 <h2 class="sec-heading">Teaching</h2>
 </div>
 <div class="section-box">
