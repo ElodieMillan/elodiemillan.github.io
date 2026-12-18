@@ -502,15 +502,15 @@ Illustration of heavy-tailed probability distributions where rare events lead to
   <div class="info-card-top"><h4>1st year of Master in Applied Mathematics</h4><span class="pill-date">2019 – 2020</span></div>
   <p class="info-card-desc">Numerical simulations, high-performance computation and partial differential equations.</p>
   </div>
-  <p class="info-card-place">University of Bordeaux</p>
+  <p class="info-card-place">Univ.  Bordeaux</p>
   </div>
   
   <div class="info-card">
   <div>
   <div class="info-card-top"><h4>Master "Agrégation de Physique"</h4><span class="pill-date">2018 – 2019</span></div>
-  <p class="info-card-desc">General physics — Preparation for the French national competitive teaching exam.</p>
+  <p class="info-card-desc">General physics and chemistry — Preparation for the French national competitive teaching exam.</p>
   </div>
-  <p class="info-card-place">University of Bordeaux</p>
+  <p class="info-card-place">Univ. Bordeaux</p>
   </div>
   
   <div class="info-card">
@@ -518,15 +518,22 @@ Illustration of heavy-tailed probability distributions where rare events lead to
   <div class="info-card-top"><h4>Master's degree in Physics</h4><span class="pill-date">2017 – 2018</span></div>
   <p class="info-card-desc">Lasers, Matter and Nanosciences: Soft matter, Condensed Matter, Biophysics, Nanophysics &amp; Optics.</p>
   </div>
-  <p class="info-card-place">University of Bordeaux</p>
+  <p class="info-card-place">Univ. Bordeaux</p>
   </div>
+
+  <div class="info-card">
+  <div>
+  <div class="info-card-top"><h4>Third year of Bachelor's degree in Physics </h4><span class="pill-date">2015 – 2016</span></div>
+  <p class="info-card-desc">Mechanic, Relativity, Quantum Physics, Mathematics for Physics, Nuclear Physics, Electronic, Electromagnetism, Fluids Physics, Numerical methods, Waves' optics and diffraction.</p>
+  </div>
+  <p class="info-card-place">Univ. Bordeaux</p>
   
   <div class="info-card">
   <div>
-  <div class="info-card-top"><h4>Bachelor's degree in Physics &amp; Chemistry</h4><span class="pill-date">2013 – 2016</span></div>
-  <p class="info-card-desc">Thermodynamics, Quantum Physics, Fluid Physics, Electromagnetism, Numerical methods &amp; Chemistry.</p>
+  <div class="info-card-top"><h4>Two years of Bachelor's degree in Physics &amp; Chemistry</h4><span class="pill-date">2013 – 2014</span></div>
+  <p class="info-card-desc">Thermodynamics, Atomic structure, Mechanics, Quantum Physics, Optic, Electronic, Organic Chemistry and Inorganic Chemistry.</p>
   </div>
-  <p class="info-card-place">University of Bordeaux</p>
+  <p class="info-card-place">Univ. Bordeaux</p>
 </div>
 </div> <!-- AJOUTER CETTE FERMETURE -->
 
