@@ -284,6 +284,56 @@ margin-bottom: 0;
 padding-top: 0;
 }
 
+/* Liste verticale traditionnelle sous chaque titre */
+.cv-list {
+background: rgba(255, 255, 255, 0.025);
+border: 1px solid #424246;
+border-left: 4px solid #c8a2ff;
+border-radius: 10px;
+padding: 2.5rem 2.2rem 1.8rem 2.2rem;
+margin-bottom: 3rem;
+}
+
+.cv-row {
+display: grid;
+grid-template-columns: 125px 1fr;
+gap: 1.5rem;
+align-items: start;
+padding: 1.1rem 0;
+border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.cv-row:last-child {
+border-bottom: none;
+padding-bottom: 0;
+}
+
+.cv-row h4 {
+font-size: 1.08rem;
+font-weight: 600;
+color: #ffffff;
+margin: 0 0 0.3rem 0;
+}
+
+.cv-row p {
+margin: 0 0 0.3rem 0;
+font-size: 0.96rem;
+color: #dcdce2;
+line-height: 1.55;
+}
+
+.cv-row .cv-place {
+font-style: italic;
+color: #9adbbf;
+font-size: 0.88rem;
+margin: 0;
+}
+
+@media (max-width: 768px) {
+.cv-row { grid-template-columns: 1fr; gap: 0.4rem; }
+}
+
+
 
 </style>
 
@@ -349,11 +399,12 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 <div class="about-visual-caption" style="margin-top: 0.5rem;">
 <strong style="display: block; color: #e0e0e0; font-style: normal; margin-bottom: 0.25rem;">Rare events</strong>
 <span style="display: block; text-align: justify; font-size: 0.85rem; line-height: 1.5;">
-Illustration of heavy-tailed probability distributions where rare events lead to faster diffusion at large displacements, relevant across soft matter, climate, and biological systems.
+Illustration of heavy-tailed probability distributions...
 </span>
 </div>
 
-</div>
+</div> <!-- ferme about-visual-box -->
+</div> <!-- AJOUTER CETTE BALISE : ferme about-hero-grid -->
 
 
 
@@ -423,9 +474,10 @@ Illustration of heavy-tailed probability distributions where rare events lead to
 <div id="education" class="sec-header-row">
 <img src="{{ '/assets/img/illustration_enseignement.jpg' | relative_url }}" alt="Education" class="sec-droplet-img" data-zoomable>
 <h2 class="sec-heading">Education</h2>
-  </div>
-  <div class="cards-grid-2">
-  
+</div>
+
+<div class="section-box"> <!-- AJOUTER CETTE OUVERTURE -->
+<div class="cards-grid-2">
   <div class="info-card">
   <div>
   <div class="info-card-top"><h4>Qualification de droit commun</h4><span class="pill-date">2025</span></div>
@@ -472,8 +524,9 @@ Illustration of heavy-tailed probability distributions where rare events lead to
   <p class="info-card-desc">Thermodynamics, Quantum Physics, Fluid Physics, Electromagnetism, Numerical methods &amp; Chemistry.</p>
   </div>
   <p class="info-card-place">University of Bordeaux</p>
-  </div>
-
 </div>
+</div> <!-- AJOUTER CETTE FERMETURE -->
 
 
+</div> <!-- ferme la colonne centrale -->
+</div> <!-- ferme portfolio-layout -->
