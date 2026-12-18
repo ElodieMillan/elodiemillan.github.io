@@ -368,7 +368,7 @@ margin: 0;
 I hold a PhD in soft matter physics and statistical physics. I am interested in the field of soft matter physics and statistical physics, from microscopic to macroscopic scales. I combine experimental physics with numerical modeling to maintain a versatile approach to the fundamental questions in my research in physics.
 </p>
 <p>
-Between 2020 and 2024, I carried out a doctoral thesis on the numerical simulation of confined Brownian motion {% cite millan2024thesis %}, a phenomenon describing the random motion of microparticles in a fluid, driven by thermal agitation. This study quantified the non-Gaussian nature of the displacement of such a particle when confined between two rigid walls, complementing an experimental study {% cite alexandre2022 %}. It also contributed to validating theoretical predictions through a substantial set of numerical simulations {% cite millan2023 %}. Code available on GitHub: <a href="https://github.com/ElodieMillan/Numerical_simulations_of_confined_brownian_motion" target="_blank">Numerical_simulations_of_confined_brownian_motion</a>.
+Between 2020 and 2024, I carried out a doctoral thesis on the numerical simulation of confined Brownian motion {% cite millan2024thesis %}, a phenomenon describing the random motion of microparticles in a fluid, driven by thermal agitation. This study quantified the non-Gaussian nature of the displacement of such a particle when confined between two rigid walls (see Fig. 1), complementing an experimental study {% cite alexandre2022 %}. It also contributed to validating theoretical predictions through a substantial set of numerical simulations {% cite millan2023 %}. Code available on GitHub: <a href="https://github.com/ElodieMillan/Numerical_simulations_of_confined_brownian_motion" target="_blank">Numerical_simulations_of_confined_brownian_motion</a>. This allows for the study of rare events that are an integral part of our world—such as tornadoes, DNA mutations, or biological reproduction. Unlike more common occurrences, these rare events may be driven by enhanced diffusion within biological systems, which contributes to their emergence <a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.132.117101" target="_blank">[V. Sposini et al., APS, 2024]</a> (see Fig. 2).
 </p>
 <p>
 In 2024, I conducted a six-month experimental postdoctoral project on the formation of water droplets in a hydrophobic polymer, polydimethylsiloxane (PDMS). I quantified and characterized the nucleation sites of microdroplets within the material, whose concentration can be controlled by adding sodium chloride or glycerol to the water [Pingulkar et al., Soft Matter, 2024]. These phenomena are mapped at the microscopic scale by interferometry and physicochemical analyses. At the macroscopic scale, I measured the evaporation of water through PDMS membranes of different thicknesses and studied the mechanical response of the material by rheology.
@@ -388,7 +388,7 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 <!-- Illustration 1 : modifier le % dans style="width: ..." pour ajuster la taille -->
 <img src="{{ '/assets/img/Plots/ThesisPlots.png' | relative_url }}" alt="Confined Brownian motion schematic" data-zoomable style="width: 85%; margin: 0 auto; display: block;">
 <div class="about-visual-caption" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">
-<strong style="display: block; color: #e0e0e0; font-style: normal; margin-bottom: 0.25rem;">Confined Brownian motion (PhD, 2020–2024)</strong>
+<strong style="display: block; color: #e0e0e0; font-style: normal; margin-bottom: 0.25rem;">Fig. 1: Confined Brownian motion (PhD, 2020–2024)</strong>
 <span style="display: block; text-align: justify; font-size: 0.85rem; line-height: 1.5;">
 (a) Numerical trajectory of a confined microparticle and (b) its Gibbs-Boltzmann equilibrium height distribution. (c–d) Non-Gaussian displacement distributions at short and long times compared to theoretical predictions.
 </span>
@@ -397,9 +397,9 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 <!-- Illustration 2 : modifier le % dans style="width: ..." pour ajuster la taille -->
 <img src="{{ '/assets/img/Plots/RareEvent.png' | relative_url }}" alt="Water microdroplets in PDMS" data-zoomable style="width: 80%; margin: 0 auto; display: block;">
 <div class="about-visual-caption" style="margin-top: 0.5rem;">
-<strong style="display: block; color: #e0e0e0; font-style: normal; margin-bottom: 0.25rem;">Rare events</strong>
+<strong style="display: block; color: #e0e0e0; font-style: normal; margin-bottom: 0.25rem;">Fig. 2: Rare events</strong>
 <span style="display: block; text-align: justify; font-size: 0.85rem; line-height: 1.5;">
-Illustration of heavy-tailed probability distributions...
+Illustration of heavy-tailed probability distributions where rare events lead to faster diffusion at large displacements, relevant across soft matter, climate, and biological systems.
 </span>
 </div>
 
