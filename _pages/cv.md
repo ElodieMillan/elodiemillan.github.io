@@ -422,9 +422,9 @@ Illustration of heavy-tailed probability distributions where rare events lead to
   <div class="info-card">
 <div>
 <div class="info-card-top"><h4>Postdoctoral fellow</h4><span class="pill-date">2025 – Now</span></div>
-<p class="info-card-desc">Coupled transport in nanoconfined electrolytes using a dynamic Surface Force Apparatus (dSFA).</p>
+<p class="info-card-desc">Coupled transport in nanoconfined electrolytes using a dynamic Surface Force Apparatus (dSFA), with Romain Lhermerout and Benjamin Cross.</p>
 </div>
-<p class="info-card-place">CNRS, Laboratoire Interdisciplinaire de Physique (LIPHY), Univ. Grenoble-Alpes</p>
+<p class="info-card-place">CNRS, Laboratoire Interdisciplinaire de Physique (<a href="https://liphy.univ-grenoble-alpes.fr/fr" target="_blank">LIPhy</a>), Univ. Grenoble-Alpes</p>
 </div>
 
 <div class="info-card">
@@ -438,15 +438,15 @@ Illustration of heavy-tailed probability distributions where rare events lead to
 <div class="info-card">
 <div>
 <div class="info-card-top"><h4>Postdoctoral fellow</h4><span class="pill-date">2024</span></div>
-<p class="info-card-desc">Microscopic and rheological study of water droplet inclusions in an elastomer (PDMS).</p>
+<p class="info-card-desc">Microscopic and rheological study of water droplet inclusions in an elastomer (PDMS), with Thomas Salez and Yacine Amarouchene.</p>
 </div>
-<p class="info-card-place">CNRS, Laboratoire Ondes et Matière d'Aquitaine (LOMA), Univ. Bordeaux</p>
+<p class="info-card-place">CNRS, Laboratoire Ondes et Matière d'Aquitaine (<a href="https://www.loma.cnrs.fr/" target="_blank">LOMA</a>), Univ. Bordeaux</p>
 </div>
 
 <div class="info-card">
 <div>
 <div class="info-card-top"><h4>PhD Researcher</h4><span class="pill-date">2020 – 2024</span></div>
-<p class="info-card-desc">Numerical simulations of confined Brownian motion between rigid walls.</p>
+<p class="info-card-desc">Numerical simulations of confined Brownian motion between rigid walls, with Thomas Salez and Yacine Amarouchene.</p>
 </div>
 <p class="info-card-place">LOMA, Univ. Bordeaux</p>
 </div>
@@ -454,7 +454,8 @@ Illustration of heavy-tailed probability distributions where rare events lead to
 <div class="info-card">
 <div>
 <div class="info-card-top"><h4>Teaching Assistant</h4><span class="pill-date">2020 – 2022</span></div>
-<p class="info-card-desc">Tutorials and lab classes in physics and engineering (65h/year).</p>
+<p class="info-card-desc">Tutorials and lab classes in physics and engineering (65h/year),</p>
+  <p class="info-card-desc">See Teaching for more details.</p>
 </div>
 <p class="info-card-place">UF de Physique et UF de Science de l'Ingénieur, Univ. Bordeaux</p>
 </div>
@@ -462,10 +463,10 @@ Illustration of heavy-tailed probability distributions where rare events lead to
 <div class="info-card">
 <div>
 <div class="info-card-top"><h4>Research Internships </h4><span class="pill-date">2016 – 2020</span></div>
-<p class="info-card-desc">Brownian particle near a wall (2020), <a href="https://www.loma.cnrs.fr/" target="_blank">Laboratoire Ondes et Matière d’Aquitaine (LOMA)</a>,</p>
-<p class="info-card-desc">Active particles at interfaces (2018),<a href="https://www.loma.cnrs.fr/" target="_blank">LOMA</a></p>
-<p class="info-card-desc">Deuterated methanol in Orion Nebula (2017),<a href="https://astrophy.u-bordeaux.fr/" target="_blank">Laboratoire d'Astrophysique de Bordeaux (LAB)</a>,</p>
-<p class="info-card-desc">Laser simulations (2016), <a href="https://celia-bordeaux.cnrs.fr/" target="_blank">CEntre Lasers Intenses et Applications (CELIA)</a>.</p>
+<p class="info-card-desc">Brownian particle near a wall (2020), Thomas Salez, <a href="https://www.loma.cnrs.fr/" target="_blank">LOMA</a>,</p>
+<p class="info-card-desc">Active particles at interfaces (2018), Thomas Bickel , <a href="https://www.loma.cnrs.fr/" target="_blank">LOMA</a></p>
+<p class="info-card-desc">Deuterated methanol in Orion Nebula (2017), Nathalie Brouillet, <a href="https://astrophy.u-bordeaux.fr/" target="_blank">Laboratoire d'Astrophysique de Bordeaux (LAB)</a>,</p>
+<p class="info-card-desc">Laser simulations (2016), Jean-Christophe Delagnes, <a href="https://celia-bordeaux.cnrs.fr/" target="_blank">CEntre Lasers Intenses et Applications (CELIA)</a>.</p>
 </div>
 <p class="info-card-place">Univ. Bordeaux</p>
 </div>
@@ -527,6 +528,7 @@ Illustration of heavy-tailed probability distributions where rare events lead to
   <p class="info-card-desc">Mechanic, Relativity, Quantum Physics, Mathematics for Physics, Nuclear Physics, Electronic, Electromagnetism, Fluids Physics, Numerical methods, Waves' optics and diffraction.</p>
   </div>
   <p class="info-card-place">Univ. Bordeaux</p>
+  </div>
   
   <div class="info-card">
   <div>
@@ -536,6 +538,126 @@ Illustration of heavy-tailed probability distributions where rare events lead to
   <p class="info-card-place">Univ. Bordeaux</p>
 </div>
 </div> <!-- AJOUTER CETTE FERMETURE -->
+
+<!-- 4. FORMATIONS & TRAINING -->
+<div id="training" class="sec-header-row">
+<img src="{{ '/assets/img/art/CoverPNASLagoin.webp' | relative_url }}" alt="Formations & Training" class="sec-droplet-img" data-zoomable>
+<h2 class="sec-heading">Formations &amp; Training</h2>
+</div>
+<div class="section-box">
+<div class="cards-grid-2">
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>WE Heraeus School</h4><span class="pill-date">2026</span></div>
+<p class="info-card-desc">Nonequilibrium physics in nanoconfinement.</p>
+</div>
+<p class="info-card-place">Les Houches, France</p>
+</div>
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Trainning University Pedagogy &amp; Group Dynamics</h4><span class="pill-date">2023</span></div>
+<p class="info-card-desc">University pedagogy Course B (training through teaching, 2023,</p>
+<p class="info-card-desc">Group dynamics in teaching situations, 2023.</p>
+</div>
+<p class="info-card-place">Univ. Bordeaux</p>
+</div>
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Trainning Research Ethics &amp; Scientific Integrity</h4><span class="pill-date">2021 – 2023</span></div>
+<p class="info-card-desc">Research ethic, Univ. Lyon, 2023,</p>
+<p class="info-card-desc">Scientific integrity in research professions, 2021,</p>
+<p class="info-card-desc">History &amp; epistemology of science seminars, 2021.</p>
+</div>
+<p class="info-card-place">Univ. Lyon &amp; Univ. Bordeaux</p>
+</div>
+
+</div>
+</div>
+
+<!-- 5. TEACHING -->
+<div id="teaching" class="sec-header-row">
+<img src="{{ '/assets/img/art/bullesPNAS.png' | relative_url }}" alt="Teaching" class="sec-droplet-img" data-zoomable>
+<h2 class="sec-heading">Teaching</h2>
+</div>
+<div class="section-box">
+<div class="cards-grid-2">
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Teaching Assistant (65 hours)</h4><span class="pill-date">2021 – 2022</span></div>
+<ul class="teaching-list">
+<li><strong>Scientific complements for chemistry:</strong> Tutorials of mathematics methods (13 hours), 2nd year of Bachelor's Chemistry.</li>
+<li><strong>Structures and vibrations:</strong> Tutorials and lab classes of vibrating mechanics (32 hours), 3rd year of Bachelor's IMSAT Engineering.</li>
+<li><strong>Electromagnetism:</strong> Tutorials and lab classes of electrostatics and magnetostatics (16 hours), 3rd year of Bachelor's Physics.</li>
+<li><strong>Mechanical system at equilibrium:</strong> Tutorials of calorimetry (16 hours), 1st year of Bachelor's IMSAT Engineering.</li>
+</ul>
+</div>
+<p class="info-card-place">Univ. Bordeaux</p>
+</div>
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Teaching Assistant (65 hours)</h4><span class="pill-date">2020 – 2021</span></div>
+<ul class="teaching-list">
+<li><strong>Scientific complements for chemistry:</strong> Tutorials of mathematics methods (13 hours), 2nd year of Bachelor's Chemistry.</li>
+<li><strong>Structures and vibrations:</strong> Tutorials and lab classes of vibrating mechanics (32 hours), 3rd year of Bachelor's IMSAT Engineering.</li>
+<li><strong>General Physics:</strong> Lab class in optics basics (12 hours), 1st year of Bachelor's Life and Earth Sciences.</li>
+<li><strong>Thermodynamics and Relativity:</strong> Lab class of thermodynamics (8 hours), 2nd year of Bachelor's Physics.</li>
+</ul>
+</div>
+<p class="info-card-place">Univ. Bordeaux</p>
+</div>
+
+</div>
+</div>
+
+<!-- 6. OTHER EXPERIENCES -->
+<div id="other-experiences" class="sec-header-row">
+<img src="{{ '/assets/img/art/CoverPNASLagoin.webp' | relative_url }}" alt="Other Experiences" class="sec-droplet-img" data-zoomable>
+<h2 class="sec-heading">Other Experiences</h2>
+</div>
+<div class="section-box">
+<div class="cards-grid-2">
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Scientific Illustration &amp; Graphic Design</h4><span class="pill-date">2021 – 2025</span></div>
+<p class="info-card-desc">
+  Creation of covers and logo design for scientific articles and research projects (see <a href="{{ '/art/' | relative_url }}">Artistic scientific works</a>).
+</p>
+</div>
+<p class="info-card-place">LOMA, Univ. Bordeaux</p>
+</div>
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Workshop Organization</h4><span class="pill-date">2020 – 2024</span></div>
+<p class="info-card-desc">Organisation of poster sessions and laboratory events.</p>
+</div>
+<p class="info-card-place">LOMA, Univ. Bordeaux</p>
+</div>
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Volunteering for the 80th anniversary of the CNRS</h4><span class="pill-date">2019</span></div>
+<p class="info-card-desc">Scientific mediation and public outreach activities.</p>
+</div>
+<p class="info-card-place">CapSciences, Bordeaux</p>
+</div>
+
+<div class="info-card">
+<div>
+<div class="info-card-top"><h4>Volunteering to promote the physics sector</h4><span class="pill-date">2017 – 2022</span></div>
+<p class="info-card-desc">"Forum des Masters", Interns conference, Doctoral school day.</p>
+</div>
+<p class="info-card-place">Univ. Bordeaux</p>
+</div>
+
+</div>
+</div>
 
 
 </div> <!-- ferme la colonne centrale -->
