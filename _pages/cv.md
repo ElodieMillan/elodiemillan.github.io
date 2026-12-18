@@ -340,14 +340,14 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 <div class="about-visual-caption" style="margin-top: 0.5rem; margin-bottom: 1.5rem;">
 <strong style="display: block; color: #e0e0e0; font-style: normal; margin-bottom: 0.25rem;">Confined Brownian motion (PhD, 2020–2024)</strong>
 <span style="display: block; text-align: justify; font-size: 0.85rem; line-height: 1.5;">
-(a) 2D numerical trajectory of a confined microparticle and (b) its equilibrium height distribution. (c–d) Non-Gaussian displacement distributions at short and long times compared to theoretical predictions.
+(a) Numerical trajectory of a confined microparticle and (b) its Gibbs-Boltzmann equilibrium height distribution. (c–d) Non-Gaussian displacement distributions at short and long times compared to theoretical predictions.
 </span>
 </div>
 
 <!-- Illustration 2 : modifier le % dans style="width: ..." pour ajuster la taille -->
 <img src="{{ '/assets/img/Plots/RareEvent.png' | relative_url }}" alt="Water microdroplets in PDMS" data-zoomable style="width: 80%; margin: 0 auto; display: block;">
 <div class="about-visual-caption" style="margin-top: 0.5rem;">
-<strong style="display: block; color: #e0e0e0; font-style: normal; margin-bottom: 0.25rem;">Non-Gaussian diffusion &amp; rare events (Postdoc, 2024)</strong>
+<strong style="display: block; color: #e0e0e0; font-style: normal; margin-bottom: 0.25rem;">Rare events</strong>
 <span style="display: block; text-align: justify; font-size: 0.85rem; line-height: 1.5;">
 Illustration of heavy-tailed probability distributions where rare events lead to faster diffusion at large displacements, relevant across soft matter, climate, and biological systems.
 </span>
