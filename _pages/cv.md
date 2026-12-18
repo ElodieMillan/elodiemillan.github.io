@@ -162,19 +162,47 @@ margin-bottom: 0;
   flex-direction: column;
   gap: 1rem;
 }
+.about-hero-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.95fr;
+  gap: 2.5rem;
+  align-items: start;
+}
 .about-visual-box img {
   width: 100%;
   border-radius: 8px;
   border: 1px solid rgba(200, 162, 255, 0.25);
   box-shadow: 0 8px 20px rgba(0,0,0,0.3);
 }
-.about-visual-caption {
-  font-size: 0.82rem;
-  color: #a8a8b3;
-  text-align: center;
-  font-style: italic;
+.about-visual-box img {
+  width: 90%; /* Changez ce pourcentage (ex: 75%, 100%) ou mettez max-width: 380px; */
+  margin: 0 auto; /* Centre l'image si width < 100% */
+  display: block;
+  border-radius: 8px;
 }
-
+/* Style de la légende (Titre en gras + description détaillée) */
+.about-visual-caption {
+  margin-top: 0.4rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  line-height: 1.5;
+}
+.caption-title {
+  display: block;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #e0e0e0; /* Blanc lumineux pour le titre */
+  font-style: normal;
+  margin-bottom: 0.25rem;
+}
+.caption-detail {
+  display: block;
+  font-size: 0.85rem;
+  color: #a8a8b3; /* Gris doux pour la description */
+  font-style: italic;
+  text-align: justify; /* Justifie la description détaillée */
+}
+  
 /* Grille 2 colonnes pour les cartes d'expérience et formation */
 .cards-grid-2 {
   display: grid;
@@ -318,20 +346,27 @@ I have a strong interest in teaching physics and in scientific outreach. My acad
 
 <!-- Colonne de droite : illustrations scientifiques -->
 <div class="about-visual-box">
-<!-- Illustration 1 : Schéma thèse -->
-<img src="/assets/img/Plots/ThesisPlots.png" alt="Confined Brownian motion schematic" data-zoomable>
-<div class="about-visual-caption">Confined Brownian particle between two rigid walls (PhD, 2020–2024)</div>
 
-<!-- Illustration 2 : Gouttes dans le PDMS -->
-<img src="{{ '/assets/img/Plots/RareEvent.png' | relative_url }}" alt="Water microdroplets in PDMS" data-zoomable>
-<div class="about-visual-caption">Water microdroplet nucleation &amp; interfaces (Postdoc, 2024)</div>
+  <!-- Illustration 1 : Schéma thèse -->
+  <img src="{{ '/assets/img/Plots/ThesisPlots.png' | relative_url }}" alt="Confined Brownian motion schematic" data-zoomable>
+  <div class="about-visual-caption">
+    <span class="caption-title">Confined Brownian motion (PhD, 2020–2024)</span>
+    <span class="caption-detail">
+      (a) 2D numerical trajectory of a confined microparticle and (b) its equilibrium height distribution. (c–d) Non-Gaussian displacement distributions at short and long times compared to theoretical predictions.
+    </span>
+  </div>
 
-<!-- Illustration 3 : Transport nanoconfiné (remplacez le nom de fichier par votre schéma dSFA) -->
-<!-- <img src="{{ '/assets/img/art/CoverPNASLagoin.webp' | relative_url }}" alt="Nanoconfined transport" data-zoomable>
-<div class="about-visual-caption">Coupled transport in nanoconfined electrolytes (Postdoc, 2025–Now)</div>
-</div> -->
+  <!-- Illustration 2 : Gouttes dans le PDMS -->
+  <img src="{{ '/assets/img/Plots/RareEvent.png' | relative_url }}" alt="Water microdroplets in PDMS" data-zoomable>
+  <div class="about-visual-caption">
+    <span class="caption-title">Non-Gaussian diffusion &amp; rare events (Postdoc, 2024)</span>
+    <span class="caption-detail">
+      Illustration of heavy-tailed probability distributions where rare events lead to faster diffusion at large displacements, relevant across soft matter, climate, and biological systems.
+    </span>
+  </div>
 
 </div>
+
 
 
 
