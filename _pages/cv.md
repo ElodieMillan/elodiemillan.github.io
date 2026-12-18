@@ -432,7 +432,7 @@ Illustration of heavy-tailed probability distributions where rare events lead to
 <div class="info-card-top"><h4>Methodological &amp; disciplinary tutoring</h4><span class="pill-date">2025</span></div>
 <p class="info-card-desc">Support for university students with specific needs and Python code tutoring.</p>
 </div>
-<p class="info-card-place">Cellule Phase, University of Bordeaux</p>
+<p class="info-card-place">Cellule Phase, Univ. Bordeaux</p>
 </div>
 
 <div class="info-card">
@@ -448,7 +448,7 @@ Illustration of heavy-tailed probability distributions where rare events lead to
 <div class="info-card-top"><h4>PhD Researcher</h4><span class="pill-date">2020 – 2024</span></div>
 <p class="info-card-desc">Numerical simulations of confined Brownian motion between rigid walls.</p>
 </div>
-<p class="info-card-place">LOMA, University of Bordeaux</p>
+<p class="info-card-place">LOMA, Univ. Bordeaux</p>
 </div>
 
 <div class="info-card">
@@ -461,10 +461,13 @@ Illustration of heavy-tailed probability distributions where rare events lead to
 
 <div class="info-card">
 <div>
-<div class="info-card-top"><h4>Research Internships (M2, M1, L3, L2)</h4><span class="pill-date">2016 – 2020</span></div>
-<p class="info-card-desc">Brownian particle near a wall (2020), Active particles at interfaces (2018), Deuterated methanol in Orion Nebula (2017), Laser simulations (2016).</p>
+<div class="info-card-top"><h4>Research Internships </h4><span class="pill-date">2016 – 2020</span></div>
+<p class="info-card-desc">Brownian particle near a wall (2020), <a href="https://www.loma.cnrs.fr/" target="_blank">Laboratoire Ondes et Matière d’Aquitaine (LOMA)</a>,</p>
+<p class="info-card-desc">Active particles at interfaces (2018),<a href="https://www.loma.cnrs.fr/" target="_blank">LOMA</a></p>
+<p class="info-card-desc">Deuterated methanol in Orion Nebula (2017),<a href="https://astrophy.u-bordeaux.fr/" target="_blank">Laboratoire d'Astrophysique de Bordeaux (LAB)</a>,</p>
+<p class="info-card-desc">Laser simulations (2016), <a href="https://celia-bordeaux.cnrs.fr/" target="_blank">CEntre Lasers Intenses et Applications (CELIA)</a>.</p>
 </div>
-<p class="info-card-place">LOMA, LAB &amp; CELIA, University of Bordeaux</p>
+<p class="info-card-place">Univ. Bordeaux</p>
 </div>
 
   </div>
